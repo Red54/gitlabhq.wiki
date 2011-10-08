@@ -30,23 +30,19 @@
   bundle
 
   RAILS_ENV=production rake db:setup
-  RAILS_ENV=production rake db:seed_fu
+  
+  # create admin user 
+  # login....admin@local.host
+  # pass....5iveL!fe
+  RAILS_ENV=production rake db:seed_fu 
 
   sudo gem install passenger
 
   sudo passenger-install-nginx-module
 
-Правим sudo vim /opt/nginx/conf/nginx.conf
-настройка сервера, конфига проекта (gitosis).
-несколько слов о юзере  для проекта. данные админа написать. Перегенерацию ключа гитосисадмина.
+Далее устанавливаем гитосис, настраиваем, меняем в нашем приложении conf/gitosis.yml и все.
 
-  cd
-  git clone git://github.com/jnstq/rails-nginx-passenger-ubuntu.git
-  sudo mv rails-nginx-passenger-ubuntu/nginx/nginx /etc/init.d/nginx
-  sudo chown root:root /etc/init.d/nginx
-
-  sudo /etc/init.d/nginx restart
-  sudo update-rc.d nginx defaults
+  rails s
 
 == Install Gitosis
   sudo aptitude install gitosis
