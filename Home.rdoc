@@ -1,28 +1,10 @@
-== Install ruby
-
-  sudo aptitude install git-core curl gcc checkinstall libxml2-dev libxslt-dev sqlite3 libsqlite3-dev     libcurl4-openssl-dev libreadline5-dev libc6-dev libssl-dev libmysql++-dev make build-essential zlib1g-dev
-
-  wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.2-p290.tar.gz
-
-  tar xfvz ruby-1.9.2-p290.tar.gz
-
-  cd ruby-1.9.2-p290
-  ./configure
-  make
-  sudo checkinstall -D
-
-  sudo gem update --system
-
-
-  echo "gem: --no-rdoc --no-ri" > ~/.gemrc
-
-
 
 == Install Project
 
   sudo easy_install pygments
 
-получение кода проекта
+Get project code
+
   git clone git://github.com/gitlabhq/gitlabhq.git
   cd gitlabhq/
 
@@ -40,7 +22,7 @@
 
   sudo passenger-install-nginx-module
 
-Далее устанавливаем гитосис, настраиваем, меняем в нашем приложении conf/gitosis.yml и все.
+Install gitosis, edit conf/gitosis.yml & start server
 
   rails s
 
@@ -61,3 +43,23 @@
 
   sudo -H -u git gitosis-init < ~/.ssh/id_rsa.pub
   sudo chmod 755 /home/git/repositories/gitosis-admin.git/hooks/post-update
+
+
+== Install ruby 1.9.2
+
+  sudo aptitude install git-core curl gcc checkinstall libxml2-dev libxslt-dev sqlite3 libsqlite3-dev  libcurl4-openssl-dev libreadline5-dev libc6-dev libssl-dev libmysql++-dev make build-essential zlib1g-dev
+
+  wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.2-p290.tar.gz
+
+  tar xfvz ruby-1.9.2-p290.tar.gz
+
+  cd ruby-1.9.2-p290
+  ./configure
+  make
+  sudo checkinstall -D
+
+  sudo gem update --system
+
+
+  echo "gem: --no-rdoc --no-ri" > ~/.gemrc
+
