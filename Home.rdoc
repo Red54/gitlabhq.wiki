@@ -1,14 +1,14 @@
 == Requirements
 
-(1) ruby 1.9.2
+* ruby 1.9.2
 
-(2) sqlite
+* sqlite
 
-(3) ubuntu/debian
+* ubuntu/debian
 
-(4) pygments lib  - sudo easy_install pygments
+* pygments lib  - sudo easy_install pygments
 
-(5) gitosis
+* gitosis
 
 == Install Project
 
