@@ -17,10 +17,6 @@
   # pass.....5iveL!fe
   RAILS_ENV=production rake db:seed_fu 
 
-  sudo gem install passenger
-
-  sudo passenger-install-nginx-module
-
 Install gitosis, edit conf/gitosis.yml & start server
 
   rails s
