@@ -14,7 +14,7 @@
   
   # create admin user 
   # login....admin@local.host
-  # pass....5iveL!fe
+  # pass.....5iveL!fe
   RAILS_ENV=production rake db:seed_fu 
 
   sudo gem install passenger
