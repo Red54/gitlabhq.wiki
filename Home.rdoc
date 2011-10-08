@@ -22,9 +22,9 @@
 
   sudo easy_install pygments
 
-  cd
 получение кода проекта
-  cd gitlab/
+  git clone git://github.com/gitlabhq/gitlabhq.git
+  cd gitlabhq/
 
   sudo gem install bundler
   bundle
