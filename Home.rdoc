@@ -1,6 +1,6 @@
 == Notes
 
-If need help with setup - ask us on twitter - http://twitter.com/#!/gitlabhq
+If need help with setup - ask us on twitter - @gitlabhq
 or use github messages
 
 We are going to provide VMWare image with project deployed soon
