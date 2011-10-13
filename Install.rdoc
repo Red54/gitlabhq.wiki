@@ -69,3 +69,20 @@ Install gitosis, edit conf/gitosis.yml & start server
 
 
   echo "gem: --no-rdoc --no-ri" > ~/.gemrc
+
+== Passenger + nginx
+
+  sudo gem install passenger
+
+  sudo passenger-install-nginx-module
+
+  sudo vim /opt/nginx/conf/nginx.conf
+
+  user gitlabhq staff;
+
+  server {
+    listen 80;
+    server_name your_host;
+    root /home/gitlabhq/gitlabhq/public;
+    passenger_enabled on;
+  }
