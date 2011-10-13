@@ -1,6 +1,8 @@
 If need help with setup - ask us on twitter - http://twitter.com/#!/gitlabhq
 or use github messages
 
++ We are going to provide VMWare image with project deployed soon
+
 == Requirements
 
 * ruby 1.9.2
