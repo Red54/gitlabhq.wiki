@@ -5,7 +5,7 @@ or use github messages
 
 We are going to provide VMWare image with project deployed soon
 
-== [[Install]]
+=== [[Install]]
 
-== [[VMWare Image]]
+=== [[VMWare Image]]
 
