@@ -5,6 +5,8 @@ or use github messages
 
 We are going to provide VMWare image with project deployed soon
 
+[[Install]]
+
 == Requirements
 
 * ruby 1.9.2
