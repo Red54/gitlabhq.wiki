@@ -1,4 +1,4 @@
-## GitLab — "GitHub" on your own server
+## GitLab — Project management/hosting on your own server
 
 ![gitlabhq](https://github.com/gitlabhq/promo/raw/master/front.png)
 
