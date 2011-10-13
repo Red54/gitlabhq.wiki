@@ -1,6 +1,6 @@
 ## GitLab — "GitHub" on your own server
 
-![gitlabhq](http://gitlabhq.com/front.png)
+![gitlabhq](https://github.com/gitlabhq/promo/raw/master/front.png)
 
 ### [[Install]]
 
