@@ -3,8 +3,6 @@
 If need help with setup - ask us on twitter - @gitlabhq
 or use github messages
 
-We are going to provide VMWare image with project deployed soon
-
 === [[Install]]
 
 === [[VMWare Image]]
