@@ -1,12 +1,5 @@
 You can download vmware image with ubuntu server & gitlab deployed
 
-```
-ssh-keygen -t rsa
-
-sudo -H -u git gitosis-init < ~/.ssh/id_rsa.pub
-
-```
-
 Access to virtual machine:
 
 user: gitlabhq
@@ -14,3 +7,12 @@ user: gitlabhq
 pass: gitlabhq
 
 [ubuntu server 10.04 (800 MB)](http://gitlabhq.com/gitlab.torrent)
+
+Important! After login - rebuild ssh keys
+
+```
+ssh-keygen -t rsa
+
+sudo -H -u git gitosis-init < ~/.ssh/id_rsa.pub
+
+```
