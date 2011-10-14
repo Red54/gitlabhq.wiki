@@ -33,6 +33,10 @@ Install gitosis, edit conf/gitosis.yml & start server
 
   rails s -e production
 
+or 
+
+  rails s -e production -d
+
 == Install Gitosis
   sudo aptitude install gitosis
 
