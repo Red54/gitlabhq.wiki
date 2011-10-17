@@ -6,7 +6,7 @@
 
 * ubuntu/debian
 
-* pygments lib  - sudo easy_install pygments
+* pygments lib  - sudo pip install pygments
 
 * gitosis
 
