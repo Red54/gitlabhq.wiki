@@ -17,7 +17,7 @@
   cd gitlabhq/
 
   # install this library first
-  sudo easy_install pygments
+  sudo pip install pygments
 
   sudo gem install bundler
   bundle
