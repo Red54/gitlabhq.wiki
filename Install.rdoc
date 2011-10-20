@@ -49,6 +49,8 @@ or
     --home /home/git \
     git
 
+    #RedHat/Fedora
+    adduser -r -s /bin/sh -c 'git version control' -U -m git
 
   ssh-keygen -t rsa
 
