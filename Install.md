@@ -11,8 +11,15 @@
 ```bash
 git clone git://github.com/gitlabhq/gitlabhq.git
 cd gitlabhq/
+
 # install this library first
 sudo pip install pygments
+
+# To install pygments using easy_install, then
+sudo apt-get install python-setuptools
+sudo easy_install pygments
+
+# Install gems
 sudo gem install bundler
 bundle install
 bundle exec rake db:setup RAILS_ENV=production
