@@ -1,7 +1,7 @@
 ## From 1.0.x to 1.1.x
 
 
-1. Update code base from `1x` or `1-stable` branch
+1. Update code base from `1x` or `1-stable` or `master` branch
 
 ```bash
 
