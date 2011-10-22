@@ -19,6 +19,9 @@ sudo pip install pygments
 sudo apt-get install python-setuptools
 sudo easy_install pygments
 
+# Installing sqlite3 as database
+sudo apt-get install libsqlite3-dev
+
 # Install gems
 sudo gem install bundler
 bundle install
