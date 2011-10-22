@@ -69,3 +69,7 @@ Prepare the database
     # login....admin@local.host
     # pass.....5iveL!fe
     bundle exec rake db:seed_fu RAILS_ENV=production
+
+or as daemon
+
+    rails s -e production -d
