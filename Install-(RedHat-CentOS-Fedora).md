@@ -70,6 +70,10 @@ Prepare the database
     # pass.....5iveL!fe
     bundle exec rake db:seed_fu RAILS_ENV=production
 
+Start the server http://localhost:3000
+
+    rails s -e production
+
 or as daemon
 
     rails s -e production -d
