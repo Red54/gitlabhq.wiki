@@ -21,6 +21,14 @@ bundle exec rake db:setup RAILS_ENV=production
 # login....admin@local.host
 # pass.....5iveL!fe
 bundle exec rake db:seed_fu RAILS_ENV=production
+
+# give your user access to remove git repo 
+# Ex.
+#   If you are going to use user 'gitlabhq' for rails server
+#   gitlabhq ALL = (git) NOPASSWD: /bin/rm" | sudo tee -a /etc/sudoers
+#
+echo "USERNAME ALL = (git) NOPASSWD: /bin/rm" | sudo tee -a /etc/sudoers
+
 ```
 
 Install gitosis, edit conf/gitosis.yml & start server
