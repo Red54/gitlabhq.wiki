@@ -1,6 +1,6 @@
 **Install ruby 1.9.2**
-#Become root
-su -
+`#Become root`
+`su -`
 #Make sure you have the prerequisite packages
 yum install git-core curl sqlite sqlite-devel
 yum groupinstall "Development Tools" "Development Libraries"
