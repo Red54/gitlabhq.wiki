@@ -2,6 +2,8 @@
 
 ### [[Install]]
 
+### [[Contribute]]
+
 ### [[VMWare Image]]
 
 
