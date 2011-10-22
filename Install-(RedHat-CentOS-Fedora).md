@@ -7,16 +7,19 @@ Become root
 Make sure you have the prerequisite packages
 
 `yum install git-core curl sqlite sqlite-devel`
+
 `yum groupinstall "Development Tools" "Development Libraries"`
 
-#Download, extract and build Ruby 1.9
-cd /opt
-wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.2-p290.tar.gz
-tar xfvz ruby-1.9.2-p290.tar.gz
-cd ruby-1.9.2-p290
-./configure
-make
-make install
+Download, extract and build Ruby 1.9
+
+`cd /opt`
+
+`wget http://ftp.ruby-lang.org/pub/ruby/1.9/ruby-1.9.2-p290.tar.gz`
+`tar xfvz ruby-1.9.2-p290.tar.gz`
+`cd ruby-1.9.2-p290`
+`./configure`
+`make`
+`make install`
 
 #Download, extract and install RubyGems
 cd /opt
