@@ -20,6 +20,7 @@ Download, extract and build Ruby 1.9
     make install
 
 Download, extract and install RubyGems
+
     cd /opt
     wget http://production.cf.rubygems.org/rubygems/rubygems-1.8.10.tgz
     tar xzvf rubygems-1.8.10
@@ -32,6 +33,7 @@ We don't want to download documentation
     echo "gem: --no-rdoc --no-ri" > ~/.gemrc
 
 **Install Gitosis**
+
 It will create a profile 'gitosis:git' on your system
     yum install gitosis
     adduser -r -s /bin/sh -c 'git version control' -U -m git
