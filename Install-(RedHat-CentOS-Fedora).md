@@ -27,14 +27,17 @@ Download, extract and install RubyGems
     ruby setup.rb
 
 If you already have rubygems, upgrade to latest version
+
     gem update --system
 
 We don't want to download documentation
+
     echo "gem: --no-rdoc --no-ri" > ~/.gemrc
 
 **Install Gitosis**
 
 It will create a profile 'gitosis:git' on your system
+
     yum install gitosis
     adduser -r -s /bin/sh -c 'git version control' -U -m git
 
@@ -44,6 +47,7 @@ It will create a profile 'gitosis:git' on your system
     sudo chmod 755 /home/git/repositories/gitosis-admin.git/hooks/post-update
 
 **Install GitLab**
+
     cd /home
     git clone git://github.com/gitlabhq/gitlabhq.git
     cd gitlabhq/
@@ -52,9 +56,10 @@ Install this library first
 
     yum install python-pygments
     gem install bundler
-
-If you get issues with gems see: http://stackoverflow.com/questions/3605235/rails-3-passenger-cant-find-git-gems-installed-by-bundler
     bundle 
+
+Note: If you get issues with installing gems see: http://stackoverflow.com/questions/3605235/rails-3-passenger-cant-find-git-gems-installed-by-bundler
+    
 
 Prepare the database
 
