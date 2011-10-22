@@ -1,6 +1,7 @@
 **Install ruby 1.9.2**
 
-`#Become root`
+Become root
+
 `su - `
 
 Make sure you have the prerequisite packages
