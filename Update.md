@@ -1,7 +1,7 @@
 ## From 1.0.x to 1.1.x
 
 
-1. Update code base from `1x` or `1-stable` or `master` branch
+### 1. Update code base from `1x` or `1-stable` or `master` branch
 
 ```bash
 
@@ -24,4 +24,4 @@ echo "USERNAME ALL = (git) NOPASSWD: /bin/rm" | sudo tee -a /etc/sudoers
 
 ```
 
-2. Restart server
+### 2. Restart server
