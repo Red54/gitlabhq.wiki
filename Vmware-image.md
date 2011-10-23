@@ -1,5 +1,7 @@
 You can download vmware image with ubuntu server & gitlab deployed
 
+VirtualBox also support
+
 Access to virtual machine:
 
 user: notroot
