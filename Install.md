@@ -24,7 +24,7 @@ sudo apt-get install libsqlite3-dev
 
 # Install gems
 sudo gem install bundler
-bundle install
+sudo bundle install
 bundle exec rake db:setup RAILS_ENV=production
   
 # create admin user 
