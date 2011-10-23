@@ -6,7 +6,7 @@ user: notroot
 
 pass: gitlabhq
 
-[ubuntu server 10.04 (530 MB)](http://downloads.gitlabhq.com/gitlab-ubuntu-server-10.04-amd64.zip)
+[ubuntu server 10.04 (501 MB)](http://downloads.gitlabhq.com/gitlab-ubuntu-server-10.04-amd64.zip)
 
 Important! After login - rebuild ssh keys
 
