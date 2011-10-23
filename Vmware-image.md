@@ -2,11 +2,11 @@ You can download vmware image with ubuntu server & gitlab deployed
 
 Access to virtual machine:
 
-user: gitlabhq
+user: notroot
 
 pass: gitlabhq
 
-[ubuntu server 10.04 (800 MB)](http://gitlabhq.com/gitlab.torrent)
+[ubuntu server 10.04 (530 MB)](http://downloads.gitlabhq.com/gitlab-ubuntu-server-10.04-amd64.zip)
 
 Important! After login - rebuild ssh keys
 
