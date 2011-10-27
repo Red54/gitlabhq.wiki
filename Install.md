@@ -114,5 +114,5 @@ server {
 }
 ```
 
-### Links
-[ryanwersal.com - installing-gitlab-on-ubuntu-server](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
+## External Links
+### [ryanwersal.com - Installing gitlab on ubuntu server](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
