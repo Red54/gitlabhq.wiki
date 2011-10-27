@@ -113,3 +113,6 @@ server {
   passenger_enabled on;
 }
 ```
+
+### Links
+[ryanwersal.com - installing-gitlab-on-ubuntu-server](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
