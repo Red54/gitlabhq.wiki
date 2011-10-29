@@ -32,6 +32,9 @@ bundle exec rake db:setup RAILS_ENV=production
 # pass.....5iveL!fe
 bundle exec rake db:seed_fu RAILS_ENV=production
 
+# you maybe need this to access gitosis
+usermod -a -G git username
+
 # give your user access to remove git repo 
 # Ex.
 #   If you are going to use user 'gitlabhq' for rails server
