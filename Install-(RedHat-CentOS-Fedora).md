@@ -1,6 +1,6 @@
 **Install ruby 1.9.2**
 
-This is work in progress, I tested on RHEL6 and install went OK but running gitlabhq complained about ``undefined method `highlight'`` which is coming from pygments. RH also ships with python 2 and I wasn't able to find an rpm with python 3 unless you want to compile from source which breaks your entire build since lots of utils depend on python2.
+This is work in progress, I tested on RHEL6 and install went OK but running gitlabhq complained about ``undefined method `highlight'`` which is coming from pygments. RH also ships with python 2 and I wasn't able to find an rpm with python 3 unless you want to compile from source which breaks your entire system since lots of utils depend on python2.
 
 Become root
 
