@@ -2,6 +2,8 @@
 
 `master` - latest changes, less stability
 
+`dev`    - used for development
+
 `1-stable` - older, but stable branch
 
 ### [[Install]]
