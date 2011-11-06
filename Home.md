@@ -1,5 +1,9 @@
 ## GitLab — Keep & manage your code on your own server
 
+master - latest changes, less stability
+
+1-stable - older, but stable branch
+
 ### [[Install]]
 
 ### [[Update]]
