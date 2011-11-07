@@ -14,6 +14,7 @@
 
 ### [[VMWare Image]]
 
+### [Releases](http://gitlabhq.com/releases.html)
 
 ***
 
