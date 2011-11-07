@@ -18,6 +18,9 @@
 
 ### [Releases](http://gitlabhq.com/releases.html)
 
+
+### [Blog](http://blog.gitlabhq.com/)
+
 ***
 
 If need help with setup - ask us on twitter - @gitlabhq or use github messages
