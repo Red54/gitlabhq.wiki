@@ -6,6 +6,9 @@
 * pygments lib  - sudo pip install pygments
 * gitosis
 
+
+## [Install guide from ryanwersal](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
+
 ## Install Project
 
 ```bash
