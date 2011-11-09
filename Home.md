@@ -1,6 +1,6 @@
 ## GitLab — Keep & manage your code on your own server
 
-This projects consists of three main branches. If you run a production server it is recommended that you stick with the `1-stabel` branch.
+This projects consists of three main branches. If you run a production server it is recommended that you stick with the `1-stable` branch.
 
  * `master`   - latest changes, less stability
  * `dev`      - used for development
