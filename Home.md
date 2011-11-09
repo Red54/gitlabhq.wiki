@@ -1,28 +1,22 @@
 ## GitLab — Keep & manage your code on your own server
 
-`master` - latest changes, less stability
+This projects consists of three main branches. If you run a production server it is recommended that you stick with the `1-stabel` branch.
 
-`dev`    - used for development
+ * `master`   - latest changes, less stability
+ * `dev`      - used for development
+ * `1-stable` - older, but stable branch
 
-`1-stable` - older, but stable branch
+## Guides
 
-### [[Install]]
+* [[Install]]
+ - [Install guide from Ryan Wersal](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
+* [[Update]]
+* [[Contribute]]
+* [[VMWare Image]]
+* [Demo](http://gitlabhq.com/demo.html)
+* [Releases](http://gitlabhq.com/releases.html)
+* [Blog](http://blog.gitlabhq.com/)
 
-### [Install guide from Ryan Wersal](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
-
-### [[Update]]
-
-### [[Contribute]]
-
-### [[VMWare Image]]
-
-### [Demo](http://gitlabhq.com/demo.html)
-
-### [Releases](http://gitlabhq.com/releases.html)
-
-
-### [Blog](http://blog.gitlabhq.com/)
-
-***
+## Contact
 
 If need help with setup - ask us on twitter - @gitlabhq or use github messages
