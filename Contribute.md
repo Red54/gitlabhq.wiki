@@ -18,9 +18,7 @@ We only accept pull requests if:
 To run the specs for Gitlab, you need to do a bit of manual setup.
 
     cd gitlabhq
-    mkdir tmp/tests
-    cd tmp/tests
-    tar zxvf ../../spec/seed_project.tar.gz
+    rake db:seed_fu RAILS_ENV=test
 
 Then you can run the test suite with rake:
 
