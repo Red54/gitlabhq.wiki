@@ -1,11 +1,27 @@
-### We develop project on our private server. 
-### Want to help? Contact us on twitter or email to become a team member. 
-### github is a mirror. 
+## Contribute to Gitlab 
 
-We accept pull requests if: 
+If you want to contribute to Gitlab, follow this process:
 
-1. it can be merged w/o problems 
+1. Fork the project
+2. Create a feature branch
+3. Code
+4. Create a pull request
 
-2. all tests passed
+We only accept pull requests if: 
 
-3. we like it :)
+* Your code has proper tests and all tests pass
+* Your code can be merged w/o problems 
+* We like it :)
+
+## Running specs
+
+To run the specs for Gitlab, you need to do a bit of manual setup.
+
+    cd gitlabhq
+    mkdir tmp/tests
+    cd tmp/tests
+    tar zxvf ../../spec/seed_project.tar.gz
+
+Then you can run the test suite with rake:
+
+    rake spec
