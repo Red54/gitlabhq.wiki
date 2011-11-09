@@ -15,7 +15,7 @@ We only accept pull requests if:
 
 ## Running specs
 
-To run the specs for Gitlab, you need to do a bit of manual setup.
+To run the specs for Gitlab, you need to run seeds for test db.
 
     cd gitlabhq
     rake db:seed_fu RAILS_ENV=test
