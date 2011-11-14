@@ -61,6 +61,8 @@ or as daemon
 rails s -e production -d
 ```
 
+When you add new repository or ssh key for the first time, server console will ask for a password for your ssh key, if you have entered any.
+
 ## Install Gitosis
 
 ```bash
