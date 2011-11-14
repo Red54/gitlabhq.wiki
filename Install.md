@@ -26,6 +26,10 @@ sudo apt-get install libsqlite3-dev
 # Install gems
 sudo gem install bundler
 sudo bundle install
+# If later it wouldn`t work with apache2 or nginx try
+# sudo bundle install --path vendor/bundle
+# (http://stackoverflow.com/questions/3605235/rails-3-passenger-cant-find-git-gems-installed-by-bundler)
+
 bundle exec rake db:setup RAILS_ENV=production
   
 # create admin user 
