@@ -11,6 +11,7 @@ This projects consists of three main branches. If you run a production server it
  - [Install guide from Ryan Wersal](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
  - [Install guide on a VPS (with Ubuntu 10.04) - romanian version](http://www.iamntz.com/2706/)
  - [Install guide on RHEL5](http://www.dejaaugustine.com/2011/10/setting-up-gitlabhq-on-rhel5/)
+ - [Git deployment strategy](http://ariejan.net/2011/11/18/deploying-a-third-party-rails-application-like-gitlab)
 * [[Update]]
 * [[Contribute]]
 * [[VMWare Image]]
