@@ -14,7 +14,7 @@ This projects consists of three main branches. If you run a production server it
  - [Install guide on RHEL5](http://www.dejaaugustine.com/2011/10/setting-up-gitlabhq-on-rhel5/)
  - [Git deployment strategy](http://ariejan.net/2011/11/18/deploying-a-third-party-rails-application-like-gitlab)
 * [[Update]]
-  - [From Pratica to Pronto]
+  - [[From Pratica to Pronto]]
 * [[Contribute]]
 * [[VMWare Image]]
 * [Demo](http://gitlabhq.com/demo.html)
