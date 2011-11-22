@@ -25,6 +25,9 @@ This projects consists of three main branches. If you run a production server it
 
 If need help with setup - ask us on twitter - @gitlabhq or use github messages
 
+## Future for Gitlab 
+
+http://blog.gitlabhq.com/whats-next
 
 ## Wiki
 
