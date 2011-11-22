@@ -47,6 +47,11 @@ usermod -a -G git username
 #
 echo "USERNAME ALL = (git) NOPASSWD: /bin/rm" | sudo tee -a /etc/sudoers
 
+
+#
+#
+#
+ssh localhost # type yes. it required once before you use gitlab
 ```
 
 Install gitosis, edit conf/gitosis.yml & start server
