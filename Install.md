@@ -15,6 +15,7 @@ cd gitlabhq/
 
 # install this library first
 sudo pip install pygments
+sudo apt-get install python-dev
 
 # To install pygments using easy_install, then
 sudo apt-get install python-setuptools
