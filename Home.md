@@ -4,6 +4,8 @@ This projects consists of three main branches. If you run a production server it
 
  * `master`   - latest changes, less stability
  * `1-stable` - older, but stable branch
+ * `pratica` - pratica release, v1.1 | stable branch
+ * `pronto` - pronto release, v1.2 | stable branch
 
 ## Guides
 
