@@ -22,3 +22,8 @@ This projects consists of three main branches. If you run a production server it
 ## Contact
 
 If need help with setup - ask us on twitter - @gitlabhq or use github messages
+
+
+## Wiki
+
+We are interested in good docs. If you have some fixes - you can improve wiki 
