@@ -25,7 +25,8 @@ Download, extract and install RubyGems
 
     cd /opt
     wget http://production.cf.rubygems.org/rubygems/rubygems-1.8.10.tgz
-    tar xzvf rubygems-1.8.10
+    tar xzvf rubygems-1.8.10.tgz
+    cd rubygems-1.8.10
     ruby setup.rb
 
 If you already have rubygems, upgrade to latest version
