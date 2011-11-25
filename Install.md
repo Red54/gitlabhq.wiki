@@ -135,3 +135,5 @@ server {
 
 ## External Links
 ### [ryanwersal.com - Installing gitlab on ubuntu server](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
+
+### [Setup GitLab using Vagrant and Chef](http://nepalonrails.tumblr.com/post/12603081685/setup-gitlab-github-clone-using-vagrant-and-chef)
