@@ -6,7 +6,6 @@
 * pygments lib  - sudo pip install pygments
 * gitosis
 
-
 ## Install Project
 
 ```bash
@@ -55,8 +54,9 @@ echo "USERNAME ALL = (git) NOPASSWD: /bin/rm" | sudo tee -a /etc/sudoers
 ssh localhost # type yes. it required once before you use gitlab
 ```
 
-Install gitosis, edit conf/gitosis.yml & start server
+Install gitosis, edit /config/gitlab.yml & start server
 
+From gitlabhq folder:
 ```bash
 rails s -e production
 ```
