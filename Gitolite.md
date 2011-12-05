@@ -7,4 +7,4 @@
   * Run `chmod -R 770  repositories/` for imported repositories
   * Run `chown -R git:git repositories/` for imported repositories
 4. Edit `gitlab.yml` with right config
-5. run `bundle exec rake gitolite_rebuild RAILS_ENV=production`
+5. run `bundle exec rake gitolite_rebuild RAILS_ENV=production`. this will recreate all users & projects at gitolite config
