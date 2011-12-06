@@ -1,3 +1,8 @@
+## 0. Preparing
+
+* install git
+* generate ssh key
+
 ## 1. Clone project
 ```bash
 git clone git://github.com/gitlabhq/gitlabhq.git
