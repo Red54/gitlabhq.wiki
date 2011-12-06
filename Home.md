@@ -17,6 +17,7 @@ This projects consists of three main branches. If you run a production server it
 * [[Update]]
   - [[From Pratica to Pronto]]
 * [[Contribute]]
+* [[Ubuntu]]
 * [[VMWare Image]]
 * [Demo](http://gitlabhq.com/demo.html)
 * [Releases](http://gitlabhq.com/releases.html)
