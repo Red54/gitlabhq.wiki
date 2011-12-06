@@ -9,7 +9,6 @@ This projects consists of three main branches. If you run a production server it
 ## Guides
 
 * [[Install]]
- - [[Ubuntu]]
  - [Setup GitLab using Vagrant and Chef](http://nepalonrails.tumblr.com/post/12603081685/setup-gitlab-github-clone-using-vagrant-and-chef)
  - [Install guide from Ryan Wersal](http://www.ryanwersal.com/blog/2011/10/18/installing-gitlab-on-ubuntu-server/)
  - [Install guide on a VPS (with Ubuntu 10.04) - romanian version](http://www.iamntz.com/2706/)
