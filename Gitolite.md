@@ -2,7 +2,7 @@
 
 0. get latest code from master
 1. Backup /home/git/repositories
-2. Setup gitolite with repository umask 0007
+2. Setup gitolite with repository $REPO_UMASK = 0007 by editing the .gitolite.rc file for the Gitolite user
 3. Restore repositories dir
   * Run `chmod -R 770  repositories/` for imported repositories
   * Run `chown -R git:git repositories/` for imported repositories
