@@ -1,6 +1,7 @@
 ## Moderno - Version 2.0 
 
 We already finished:
+
 * Merge requests
 * gitolite support
 * Team permissions improved
@@ -10,6 +11,7 @@ We already finished:
 
 
 We currently working on:
+
 * fixing design issues
 * refactoring js codebase
 * allow to select default branch other than `master`
@@ -17,6 +19,7 @@ We currently working on:
 * backend code refactoring
 
 We are looking for help with:
+
 * better documentation
 * install scripts for other os
 * script for update `.gitolite.rc` file with umask 0007
