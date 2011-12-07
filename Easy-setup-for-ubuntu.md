@@ -1,6 +1,6 @@
 ## For unstable version 2.0
 
-1. login as user, install git & generate ssh key, clone `git@github.com:gitlabhq/gitlabhq_install.git`
+1. login as user, install git & generate ssh key, clone `git://github.com/gitlabhq/gitlabhq_install.git`
 2. Install packages - `./ubuntu_packages.sh`
 3. Install ruby - `./ubuntu_ruby.sh`
 4. Install gitolite with umask 0007 - `./ubuntu_gitolite.sh`
