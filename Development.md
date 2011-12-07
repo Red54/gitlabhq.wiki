@@ -1,6 +1,6 @@
 ## Moderno - Version 2.0 
 
-We already finished:
+### We already finished:
 
 * Merge requests
 * gitolite support
@@ -10,7 +10,7 @@ We already finished:
 * improved commit page
 
 
-We currently working on:
+### We currently working on:
 
 * fixing design issues
 * refactoring js codebase
@@ -18,7 +18,7 @@ We currently working on:
 * manage repository branches
 * backend code refactoring
 
-We are looking for help with:
+### We are looking for help with:
 
 * better documentation
 * install scripts for other os
