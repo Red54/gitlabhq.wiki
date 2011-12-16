@@ -36,7 +36,7 @@ ssh gitlabhq@localhost
 #### Download prerequisite packages including postfix for sending email
 
 `
-sudo aptitude install git-core curl gcc libxml2-dev libxslt-dev sqlite3 libsqlite3-dev libcurl4-openssl-dev libreadline5-dev libc6-dev libssl-dev libmysql++-dev make build-essential zlib1g-dev python-dev python-setuptools postfix gitosis -y
+sudo aptitude install git-core curl gcc libxml2-dev libxslt-dev sqlite3 libsqlite3-dev libcurl4-openssl-dev libreadline5-dev libc6-dev libssl-dev libmysql++-dev make build-essential zlib1g-dev python-dev python-setuptools postfix gitosis libyaml-ruby libyaml-dev -y
 `
 
 #### Download tar of ruby 1.9.2
