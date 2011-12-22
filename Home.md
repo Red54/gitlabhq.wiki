@@ -21,6 +21,7 @@ This projects consists of three main branches. If you run a production server it
  - [Git deployment strategy](http://ariejan.net/2011/11/18/deploying-a-third-party-rails-application-like-gitlab)
 * [[Update]]
   - [[From Pratica to Pronto]]
+  - [[From Pronto to Moderno]]
 * [[Development]]
 * [[Contribute]]
 * [[VMWare Image]]
