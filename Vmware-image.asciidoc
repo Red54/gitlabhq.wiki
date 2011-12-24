@@ -8,6 +8,8 @@ user: notroot
 
 pass: gitlabhq
 
+*Warning* the Keyboard layout is QUERTY to switch to AZERT type: +sudo loadkeys fr+
+
 [ubuntu server 10.04 (501 MB)](http://downloads.gitlabhq.com/gitlab-ubuntu-server-10.04-amd64.zip)
 
 Important! After login - rebuild ssh keys
