@@ -19,6 +19,7 @@ This projects consists of three main branches. If you run a production server it
  - [Install guide on a VPS (with Ubuntu 10.04) - romanian version](http://www.iamntz.com/2706/)
  - [Install guide on RHEL5](http://www.dejaaugustine.com/2011/10/setting-up-gitlabhq-on-rhel5/)
  - [Git deployment strategy](http://ariejan.net/2011/11/18/deploying-a-third-party-rails-application-like-gitlab)
+ - [[Export existing repositories to gitlab]]
 * [[Update]]
   - [[From Pratica to Pronto]]
   - [[From Pronto to Moderno]]
