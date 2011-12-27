@@ -25,7 +25,7 @@ This projects consists of three main branches. If you run a production server it
   - [[From Pronto to Moderno]]
 * [[Development]]
 * [[Contribute]]
-* [[VMWare Image]]
+* [[Vmware image (v1.2)]]
 * [Demo](http://gitlabhq.com/demo.html)
 * [Releases](http://gitlabhq.com/releases.html)
 * [Blog](http://blog.gitlabhq.com/)
