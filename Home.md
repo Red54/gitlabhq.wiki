@@ -3,6 +3,7 @@
 This projects consists of three main branches. If you run a production server it is recommended that you stick with the `1-stable` branch.
 
  * `master`   - latest changes, less stability
+ * `moderno`   - moderno release, v2.0  | stable branch
  * `pronto`   - pronto release, v1.2  | stable branch
  * `pratica`  - pratica release, v1.1 | stable branch
 
