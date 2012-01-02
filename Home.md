@@ -1,5 +1,6 @@
 ![Screenshot](http://www.gitlabhq.com/front.png)
 
+ 
 ## GitLab — Keep & manage your code on your own server
 
 Repository Branches:
@@ -11,6 +12,9 @@ Repository Branches:
 ## Install for `master`
 
 * [[Ubuntu]]
+* [[Debian]]
+* [[Fedora]]
+* [[CentOS]]
 
 ## Guides
 
