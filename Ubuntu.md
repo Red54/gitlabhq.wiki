@@ -1,39 +1,51 @@
-## 0. Preparing
+## Ubuntu installation
+
+### Preparing
 
 * install git
 * generate ssh key
 
-## 1. Clone project
-```bash
-git clone git://github.com/gitlabhq/gitlabhq.git
-
-cd gitlabhq/
-```
-
-## 2. Install Ruby 
+### 1. Clone gitlab easy install repo 
 
 ```bash
-# if you dont have ruby installed
-sudo ./install/ubuntu_ruby.sh
+  git clone git://github.com/gitlabhq/gitlabhq_install.git
+
+  cd gitlabhq_install`
 ```
 
-
-## 3. Install & setup Gitolite
-### IMPORTANT!!! Set repository umask as 0007 for gitolite during setup
+### 2. Install packages required for ruby 1.9.2
 
 ```bash
-sudo ./install/ubuntu_gitolite.sh
+./ubuntu_packages.sh
 ```
 
-## 4. Setup Gitlab
+### 3. Install ruby 1.9.2
 
 ```bash
-# Gitlab gems install & db setup
-sudo ./install/ubuntu_gitlab.sh
+./ubuntu_ruby.sh
 ```
 
-## 5. Run server
+### 4. Install gitolite with umask 0007(required)  
 
 ```bash
-rails s -e production
+./ubuntu_gitolite.sh
 ```
+
+### 5. logout & login again
+### 6. Clone & setup gitlab
+
+```bash
+./ubuntu_gitlab.sh
+```
+
+### 7. Start server
+
+`bundle exec rails s -e production`
+
+### 8. Visit [http://localhost:3000](http://localhost:3000)
+
+### 9. Login with credentials:
+
+User - `admin@localhost.com`
+
+Password - `5iveL!fe`
