@@ -1,11 +1,12 @@
+![Screenshot](http://www.gitlabhq.com/front.png)
+
 ## GitLab — Keep & manage your code on your own server
 
-This projects consists of three main branches. If you run a production server it is recommended that you stick with the `1-stable` branch.
+Repository Branches:
 
  * `master`   - latest changes, less stability
- * `moderno`   - moderno release, v2.0  | stable branch
- * `pronto`   - pronto release, v1.2  | stable branch
- * `pratica`  - pratica release, v1.1 | stable branch
+ * `moderno`  - v2.0 | stable branch (Recommended)
+ * `pronto`   - v1.2 | stable branch
 
 ## Install for `master`
 
@@ -32,10 +33,6 @@ This projects consists of three main branches. If you run a production server it
 ## Contact
 
 If need help with setup - ask us on twitter - @gitlabhq or use github messages
-
-## Future for Gitlab 
-
-http://blog.gitlabhq.com/whats-next
 
 ## Wiki
 
