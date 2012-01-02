@@ -23,6 +23,8 @@ This projects consists of three main branches. If you run a production server it
   - [[From Pratica to Pronto]]
   - [[From Pronto to Moderno]]
 
+* [[v1.2 Links]]
+
 ## Links
 
 * [[Development]]
