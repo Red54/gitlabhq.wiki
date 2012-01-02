@@ -24,6 +24,9 @@ This projects consists of three main branches. If you run a production server it
 * [[Update]]
   - [[From Pratica to Pronto]]
   - [[From Pronto to Moderno]]
+
+## Links
+
 * [[Development]]
 * [[Contribute]]
 * [[Vmware image (v1.2)]]
