@@ -18,10 +18,10 @@ Repository Branches:
 
 ## Install for stable version
 
-* [Ubuntu](Ubuntu-stable)
-* [Debian](Debian-stable)
-* [Fedora](Fedora-stable)
-* [CentOS](CentOS-stable)
+* [[Ubuntu.stable]]
+* [[Debian.stable]]
+* [[Fedora.stable]]
+* [[CentOS.stable]]
 
 ## Guides
 
