@@ -23,6 +23,10 @@ Repository Branches:
 * [[Fedora.stable]]
 * [[CentOS.stable]]
 
+## VMWare image with stable version
+
+* [[vmware-stable]]
+
 ## Guides
 
 * [[v2.0]]
