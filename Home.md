@@ -13,12 +13,8 @@ This projects consists of three main branches. If you run a production server it
 
 ## Guides
 
-* [[v2.0 Install]]
- - [[v2.0 Easy setup for Ubuntu]]
- - [v2.0 Install guide on Fedora](http://wasil.org/en/gitlab-installation-on-fedora-16-with-gitolite)
+* [[v2.0]]
 
-
- - [[Export existing repositories to gitlab]]
 * [[Update]]
   - [[From Pratica to Pronto]]
   - [[From Pronto to Moderno]]
