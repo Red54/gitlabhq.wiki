@@ -14,12 +14,10 @@ This projects consists of three main branches. If you run a production server it
 ## Guides
 
 * [[v2.0]]
-
+* [[v1.2]]
 * [[Update]]
   - [[From Pratica to Pronto]]
   - [[From Pronto to Moderno]]
-
-* [[v1.2 Links]]
 
 ## Links
 
