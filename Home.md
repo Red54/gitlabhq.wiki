@@ -16,6 +16,13 @@ Repository Branches:
 * [[Fedora]]
 * [[CentOS]]
 
+## Install for stable version
+
+* [Ubuntu](Ubuntu-stable)
+* [Debian](Debian-stable)
+* [Fedora](Fedora-stable)
+* [CentOS](CentOS-stable)
+
 ## Guides
 
 * [[v2.0]]
