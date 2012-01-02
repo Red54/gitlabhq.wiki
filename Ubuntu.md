@@ -1,5 +1,3 @@
-## Ubuntu installation
-
 ### Preparing
 
 * install git
