@@ -36,4 +36,4 @@ If need help - ask us on twitter - `@gitlabhq` or use github issues
 
 ## Wiki
 
-We are interested in good docs. If you have some fixes - you can improve wiki 
+Project wiki is open for edit. We are interested in good docs. If you have some fixes - you can improve wiki 
