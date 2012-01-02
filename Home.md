@@ -32,7 +32,7 @@ Repository Branches:
 
 ## Contact
 
-If need help with setup - ask us on twitter - @gitlabhq or use github messages
+If need help - ask us on twitter - `@gitlabhq` or use github issues
 
 ## Wiki
 
