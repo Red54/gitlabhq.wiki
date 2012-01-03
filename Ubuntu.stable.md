@@ -7,7 +7,7 @@
 
 
 
-### 2. Create git user & install gitolite
+### 2. [[Gitolite]]Create git user & install gitolite
 
 ```bash
 
