@@ -55,7 +55,7 @@ sudo chown -R git:git /home/git/repositories/
 ### 3. Install packages required fr gitlabhq
 
 ```bash
-sudo apt-get install python-dev python-pip redis-server libicu-dev
+sudo apt-get install python-dev python-pip
 sudo pip install pygments
 sudo gem install bundler
 ```
@@ -63,10 +63,9 @@ sudo gem install bundler
 ### 4. Install gitlabhq
 
 ```bash
-git clone git://github.com/gitlabhq/gitlabhq.git
+git clone -b moderno git://github.com/gitlabhq/gitlabhq.git
 cd gitlabhq
 bundle install --without development test
-sudo gem install charlock_holmes
 bundle exec rake db:setup RAILS_ENV=production
 bundle exec rake db:seed_fu RAILS_ENV=production
 ```
