@@ -34,6 +34,6 @@ bundle exec rake db:seed_fu RAILS_ENV=production
 
 ### 7. Login with credentials:
 
-User - `admin@localhost.com`
+User - `admin@local.host`
 
 Password - `5iveL!fe`
