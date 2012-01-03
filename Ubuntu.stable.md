@@ -5,14 +5,12 @@
 
 ### 1. [[Ruby]]  (skip if exists)
 
-
-
 ### 2. [[Gitolite]]
 
 ### 3. Install packages required for gitlabhq
 
 ```bash
-sudo apt-get install python-dev python-pip
+sudo apt-get install python-dev python-pip sendmail
 sudo pip install pygments
 sudo gem install bundler
 ```
