@@ -3,46 +3,36 @@
 * install git
 * generate ssh key
 
-### 1. Clone gitlab easy install repo 
+### 1. [[Ruby]]  (skip if exists)
+
+### 2. [[Gitolite]]
+
+### 3. Install packages required for gitlabhq
 
 ```bash
-  git clone git://github.com/gitlabhq/gitlabhq_install.git
-
-  cd gitlabhq_install`
+sudo apt-get install python-dev python-pip sendmail redis-server  libicu-dev
+sudo pip install pygments
+sudo gem install bundler
 ```
 
-### 2. Install packages required for ruby 1.9.2
+### 4. Install gitlabhq
 
 ```bash
-./ubuntu_packages.sh
+git clone git://github.com/gitlabhq/gitlabhq.git
+cd gitlabhq
+bundle install --without development test
+sudo gem install charlock_holmes
+bundle exec rake db:setup RAILS_ENV=production
+bundle exec rake db:seed_fu RAILS_ENV=production
 ```
 
-### 3. Install ruby 1.9.2
-
-```bash
-./ubuntu_ruby.sh
-```
-
-### 4. Install gitolite with umask 0007(required)  
-
-```bash
-./ubuntu_gitolite.sh
-```
-
-### 5. logout & login again
-### 6. Clone & setup gitlab
-
-```bash
-./ubuntu_gitlab.sh
-```
-
-### 7. Start server
+### 5. Start server
 
 `bundle exec rails s -e production`
 
-### 8. Visit [http://localhost:3000](http://localhost:3000)
+### 6. Visit [http://localhost:3000](http://localhost:3000)
 
-### 9. Login with credentials:
+### 7. Login with credentials:
 
 User - `admin@localhost.com`
 
