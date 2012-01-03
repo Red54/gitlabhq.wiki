@@ -33,4 +33,4 @@ sudo chown -R git:git /home/git/repositories/
 
 ```
 
-!!! Logout & login again to apply git group to your user
+### !!! Logout & login again to apply git group to your user
