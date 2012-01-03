@@ -9,7 +9,7 @@
 
 ### 2. [[Gitolite]]
 
-### 3. Install packages required fr gitlabhq
+### 3. Install packages required for gitlabhq
 
 ```bash
 sudo apt-get install python-dev python-pip
