@@ -23,6 +23,14 @@ Repository Branches:
 * [[Fedora.stable]]
 * [[CentOS.stable]]
 
+## How To Use
+
+* [[FirstLogin]]
+* [[UI]]
+* [[Issues]]
+* [[MergeRequests]]
+* [[Admin]]
+
 ## VMWare image with stable version
 
 * [[vmware-stable]]
