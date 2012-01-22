@@ -6,8 +6,7 @@
 Repository Branches:
 
  * `master`   - latest changes, less stability
- * `moderno`  - v2.0 | stable branch (Recommended)
- * `pronto`   - v1.2 | stable branch
+ * `stable`   - v2.1 | latest stable version (Recommended)
 
 ## Install for `master`
 
