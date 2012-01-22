@@ -1,4 +1,4 @@
-## Create git user & install gitolite
+## 1. Create git user & install gitolite
 
 ```bash
 
@@ -33,13 +33,17 @@ sudo chown -R git:git /home/git/repositories/
 
 ```
 
-### !!! Logout & login again to apply git group to your user
+##  2. Logout & login again to apply git group to your user
 
 
 ```
-# clone admin repo to add localhost to known_hosts & be sure your user has access to gitolite
+# clone admin repo to add localhost to known_hosts
+# & be sure your user has access to gitolite
 git clone git@localhost:gitolite-admin.git /tmp/gitolite-admin 
 
 ```
 
-### Be sure you've set repository umask to 0007 in /home/git/.gitolite.rc
+## 3. Be sure you've set repository umask to 0007 in /home/git/.gitolite.rc
+
+
+### 
