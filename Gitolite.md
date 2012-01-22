@@ -31,7 +31,15 @@ sudo -u git -H sh -c "PATH=/home/git/bin:$PATH; gl-setup ~/rails.pub"
 sudo chmod -R g+rwX /home/git/repositories/
 sudo chown -R git:git /home/git/repositories/
 
-ssh git@localhost
 ```
 
 ### !!! Logout & login again to apply git group to your user
+
+
+```
+# clone admin repo to add localhost to known_hosts & be sure your user has access to gitolite
+git clone git@localhost:gitolite-admin.git /tmp/gitolite-admin 
+
+```
+
+### Be sure you've set repository umask to 0007 in /home/git/.gitolite.rc
