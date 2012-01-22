@@ -31,6 +31,7 @@ sudo -u git -H sh -c "PATH=/home/git/bin:$PATH; gl-setup ~/rails.pub"
 sudo chmod -R g+rwX /home/git/repositories/
 sudo chown -R git:git /home/git/repositories/
 
+ssh git@localhost
 ```
 
 ### !!! Logout & login again to apply git group to your user
