@@ -46,7 +46,6 @@ Repository Branches:
 
 * [[Development]]
 * [[Contribute]]
-* [[Vmware image (v1.2)]]
 * [Demo](http://gitlabhq.com/demo.html)
 * [Blog](http://blog.gitlabhq.com/)
 
