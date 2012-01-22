@@ -41,6 +41,8 @@ sudo chown -R git:git /home/git/repositories/
 # & be sure your user has access to gitolite
 git clone git@localhost:gitolite-admin.git /tmp/gitolite-admin 
 
+# if succeed  you can remote it
+rm -rf /tmp/gitolite-admin 
 ```
 
 ## 3. Be sure you've set repository umask to 0007 in /home/git/.gitolite.rc
