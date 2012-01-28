@@ -42,6 +42,7 @@ Repository Branches:
   - [[From 2.0 to 2.1]]
   - [[From Pratica to Pronto]]
   - [[From Pronto to Moderno]]
+* [[Setting up LDAP auth]]
 
 ## Links
 
