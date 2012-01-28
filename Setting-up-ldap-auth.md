@@ -1,0 +1,4 @@
+Gitlab support ldap authenticate.
+You must edit config file config/initializers/devise.rb (line 202) end restart server.
+Example config available here https://github.com/intridea/omniauth-ldap.
+
