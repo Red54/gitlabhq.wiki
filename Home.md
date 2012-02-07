@@ -34,6 +34,10 @@ Repository Branches:
 
 * [[vmware-stable]]
 
+## VirtualBox image with master branch version
+
+* [[VirtualBox Image]]
+
 ## Guides
 
 * [[v2.0]]
