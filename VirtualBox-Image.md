@@ -25,13 +25,13 @@ Login the machine:
 $ vagrant ssh
 ```
 
-restart and upgrade Gitlab Web Server:
+Restart and upgrade Gitlab Web Server:
 
 ```bash
 ./restart_and_upgarde_gitlabhq
 ```
 
-visit the page:
+Visit the gitlab homepage:
 
 ```
 http://33.33.33.10
