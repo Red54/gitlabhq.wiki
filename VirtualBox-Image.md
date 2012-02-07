@@ -31,6 +31,12 @@ restart and upgrade Gitlab Web Server:
 ./restart_and_upgarde_gitlabhq
 ```
 
+visit the page:
+
+```
+http://33.33.33.10
+```
+
 GitLab Admin Login:
 
 ```bash
