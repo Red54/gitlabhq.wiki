@@ -1,14 +1,6 @@
 You can download VirtualBox Image with ubuntu server & gitlab deployed
 
-Download here : http://115.com/file/e7h0joq0
-
-Visit this site to get a account, and sign in:
-
-http://www.bugmenot.com/view/115.com
-
-Click the white button to download:
-
-![download](http://i.minus.com/iDKwZrERK3SyQ.png)
+Download here : http://minus.com/m55CpmY6C
 
 Access virtual machine with vagrant:
 
@@ -27,7 +19,7 @@ Vagrant::Config.run do |config|
 end
 ```
 
-Login the machine:
+Machine Login:
 
 ```bash
 $ vagrant ssh
