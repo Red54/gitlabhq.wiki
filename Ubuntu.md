@@ -42,3 +42,11 @@ cp config/gitlab.yml.example config/gitlab.yml
 User - `admin@local.host`
 
 Password - `5iveL!fe`
+
+### 8. Resque (Optional)
+
+_for post-recieve hooks you need to start resque:_
+
+`mkdir tmp/pids`
+
+`nohup bundle exec rake environment resque:work QUEUE=* RAILS_ENV=production PIDFILE=tmp/pids/resque_worker_QUEUE.pid & >> log/resque_worker_QUEUE.log 2>&1`
