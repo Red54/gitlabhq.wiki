@@ -24,6 +24,11 @@ bundle install --without development test
 sudo gem install charlock_holmes
 bundle exec rake db:setup RAILS_ENV=production
 bundle exec rake db:seed_fu RAILS_ENV=production
+
+# Rename config files
+cp config/database.yml.example config/database.yml
+cp config/gitlab.yml.example config/gitlab.yml
+
 ```
 
 ### 5. Start server
