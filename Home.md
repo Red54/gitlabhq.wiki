@@ -1,4 +1,4 @@
-![Screenshot](http://gitlabhq.com/img/code_browse.png)
+![Screenshot](https://github.com/gitlabhq/www.gitlabhq.com/raw/master/img/code_browse.png)
 
  
 ## GitLab — Keep & manage your code on your own server
