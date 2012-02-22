@@ -20,6 +20,11 @@ sudo gem install bundler
 ```bash
 git clone -b stable git://github.com/gitlabhq/gitlabhq.git
 cd gitlabhq
+
+# Rename config files
+cp config/database.yml.example config/database.yml
+cp config/gitlab.yml.example config/gitlab.yml
+
 sudo gem install charlock_holmes -v '0.6.8'
 bundle install --without development test
 bundle exec rake db:setup RAILS_ENV=production
