@@ -10,15 +10,11 @@ Repository Branches:
 
 ## Install for `master`
 
-* [[Fedora]]
 * [[Linux]]
 
 ## Install for stable version
 
-* [[Ubuntu.stable]]
-* [[Debian.stable]]
-* [[Fedora.stable]]
-* [[CentOS.stable]]
+* [[Linux.stable]]
 
 ## How To Use
 
