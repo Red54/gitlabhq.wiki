@@ -10,10 +10,7 @@ Repository Branches:
 
 ## Install for `master`
 
-* [[Ubuntu]]
-* [[Debian]]
 * [[Fedora]]
-* [[CentOS]]
 * [[Linux]]
 
 ## Install for stable version
