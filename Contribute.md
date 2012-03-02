@@ -11,6 +11,8 @@ We only accept pull requests if:
 
 * Your code has proper tests and all tests pass
 * Your code can be merged w/o problems 
+* It wont broke existing functionality
+* Its a quality code
 * We like it :)
 
 ## Running specs
