@@ -19,6 +19,10 @@ Repository Branches:
 ## Update
 * [[From 2.2 to 2.3]]
 
+## Issues
+
+* [[READ THIS BEFORE SUBMIT AN ISSUE]]
+
 ## VirtualBox image with master branch version
 
 * [[VirtualBox Image]]
