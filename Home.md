@@ -14,6 +14,7 @@ Repository Branches:
 * [[Debian]]
 * [[Fedora]]
 * [[CentOS]]
+* [[Linux]]
 
 ## Install for stable version
 
