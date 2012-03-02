@@ -59,7 +59,6 @@ Password - `5iveL!fe`
 
 ### 8. Run [Resque](https://github.com/defunkt/resque)
 
-
 ```bash 
 # Manually
 bundle exec rake environment resque:work QUEUE=* RAILS_ENV=production
