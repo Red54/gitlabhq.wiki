@@ -10,7 +10,16 @@
 ### 3. Install packages required for gitlabhq
 
 ```bash
+
+# Ubuntu/Debian
 sudo apt-get install python-dev python-pip sendmail redis-server  libicu-dev
+
+# Fedora/CentOS
+sudo yum install python-dev python-pip sendmail redis-server  libicu-dev
+
+```
+
+```bash
 sudo pip install pygments
 sudo gem install bundler
 ```
