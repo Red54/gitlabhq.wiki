@@ -29,14 +29,19 @@ sudo gem install bundler
 ```bash
 git clone git://github.com/gitlabhq/gitlabhq.git
 cd gitlabhq
-bundle install --without development test
-sudo gem install charlock_holmes
-bundle exec rake db:setup RAILS_ENV=production
-bundle exec rake db:seed_fu RAILS_ENV=production
 
 # Rename config files
 cp config/database.yml.example config/database.yml
 cp config/gitlab.yml.example config/gitlab.yml
+
+# Install gems
+sudo gem install charlock_holmes
+bundle install --without development test
+
+# Setup DB
+bundle exec rake db:setup RAILS_ENV=production
+bundle exec rake db:seed_fu RAILS_ENV=production
+
 
 ```
 
@@ -54,6 +59,12 @@ Password - `5iveL!fe`
 
 ### 8. Run [Resque](https://github.com/defunkt/resque)
 
-`mkdir tmp/pids`
 
-`nohup bundle exec rake environment resque:work QUEUE=* RAILS_ENV=production PIDFILE=tmp/pids/resque_worker_QUEUE.pid & >> log/resque_worker_QUEUE.log 2>&1`
+```bash 
+# Manually
+bundle exec rake environment resque:work QUEUE=* RAILS_ENV=production
+
+# Gitlab start script
+./resque.sh
+
+```
