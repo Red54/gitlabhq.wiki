@@ -41,7 +41,6 @@ Repository Branches:
 
 ## Links
 
-* [[Development]]
 * [[Contribute]]
 * [Demo](http://gitlabhq.com/demo.html)
 * [Blog](http://blog.gitlabhq.com/)
@@ -53,4 +52,4 @@ If need help - ask us on twitter - `@gitlabhq` or use github issues
 
 ## Wiki
 
-Project wiki is open for edit. We are interested in good docs. If you have some fixes - you can improve wiki 
+We are interested in good docs. If you have some fixes - send it to us with email
