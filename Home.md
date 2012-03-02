@@ -16,17 +16,8 @@ Repository Branches:
 
 * [[Linux.stable]]
 
-## How To Use
-
-* [[FirstLogin]]
-* [[UI]]
-* [[Issues]]
-* [[MergeRequests]]
-* [[Admin]]
-
-## VMWare image with stable version
-
-* [[vmware-stable]]
+## Update
+* [[From 2.2 to 2.3]]
 
 ## VirtualBox image with master branch version
 
@@ -37,6 +28,7 @@ Repository Branches:
 * [[v2.0]]
 * [[v1.2]]
 * [[Update]]
+  - [[From 2.2 to 2.3]]
   - [[From 2.1 to 2.2]]
   - [[From 2.0 to 2.1]]
   - [[From Pratica to Pronto]]
