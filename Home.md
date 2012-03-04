@@ -21,7 +21,7 @@ Repository Branches:
 
 ## Issues
 
-* [[READ THIS BEFORE SUBMIT AN ISSUE]]
+* [[Read this before you submit an issue]]
 
 ## VirtualBox image with master branch version
 
