@@ -12,7 +12,7 @@ Repository Branches:
 
 * [[Linux]]
 
-## Install for stable version
+## Install for `stable version`
 
 * [[Linux.stable]]
 
