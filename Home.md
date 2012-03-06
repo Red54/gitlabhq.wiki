@@ -29,8 +29,7 @@ Repository Branches:
 
 ## Guides
 
-* [[v2.0]]
-* [[v1.2]]
+* [[Export existing repositories to gitlab]]
 * [[Update]]
   - [[From 2.2 to 2.3]]
   - [[From 2.1 to 2.2]]
