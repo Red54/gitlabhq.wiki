@@ -31,8 +31,15 @@ git clone git://github.com/gitlabhq/gitlabhq.git
 cd gitlabhq
 
 # Rename config files
-cp config/database.yml.example config/database.yml
 cp config/gitlab.yml.example config/gitlab.yml
+
+# Select db you want to use
+# SQLite
+cp config/database.yml.sqlite config/database.yml
+
+# Or 
+# Mysql
+cp config/database.yml.example config/database.yml
 
 # Install gems
 sudo gem install charlock_holmes
