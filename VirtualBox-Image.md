@@ -28,6 +28,8 @@ $ vagrant ssh
 Restart and upgrade Gitlab Web Server:
 
 ```bash
+cp gitlabhq/config/gitlab.yml{.example,}
+cp gitlabhq/config/database.yml{.example,}
 ./restart_and_upgarde_gitlabhq
 ```
 
