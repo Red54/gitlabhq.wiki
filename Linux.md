@@ -52,6 +52,30 @@ bundle exec rake db:seed_fu RAILS_ENV=production
 
 ```
 
+### Validate your gitlab installation: 
+
+```bash
+bundle exec rake gitlab_status
+```
+
+> 
+```bash
+# OUTPUT EXAMPLE
+Starting diagnostic
+config/database.yml............exists
+config/gitlab.yml............exists
+/home/git/repositories/............exists
+/home/git/repositories/ is writable?............YES
+remote: Counting objects: 603, done.
+remote: Compressing objects: 100% (466/466), done.
+remote: Total 603 (delta 174), reused 0 (delta 0)
+Receiving objects: 100% (603/603), 53.29 KiB, done.
+Resolving deltas: 100% (174/174), done.
+Can clone gitolite-admin?............YES
+UMASK for .gitolite.rc is 0007? ............YES
+
+```
+
 ### 5. Start server
 
 `bundle exec rails s -e production`
