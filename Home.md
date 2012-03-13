@@ -10,7 +10,7 @@ Repository Branches:
 
 ## Install for `master`
 
-* [[Linux]]
+* [https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md]
 
 ## Install for `stable version`
 
