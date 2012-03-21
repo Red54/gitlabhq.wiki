@@ -19,3 +19,10 @@ bundle exec rake update_hooks RAILS_ENV=production
 
 
 ### 3. Restart (or start) Resque
+
+```bash
+
+# Update hooks
+./resque.sh
+
+```
