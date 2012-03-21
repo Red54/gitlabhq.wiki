@@ -16,3 +16,6 @@ bundle exec rake update_hooks RAILS_ENV=production
 ```
 
 ### 2. Restart server
+
+
+### 3. Restart (or start) Resque
