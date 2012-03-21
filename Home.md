@@ -6,7 +6,7 @@
 Repository Branches:
 
  * `master`   - latest changes, less stability
- * `stable`   - v2.2 | latest stable version (Recommended)
+ * `stable`   - v2.3 | latest stable version (Recommended)
 
 ## Install for `master`
 
@@ -14,7 +14,7 @@ Repository Branches:
 
 ## Install for `stable version`
 
-* [[Linux.stable]]
+* [Install](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
 
 ## Update
 * [[From 2.2 to 2.3]]
