@@ -27,9 +27,14 @@ Repository Branches:
 
 * [[Read this before you submit an issue]]
 
-## VirtualBox image with master branch version
+## VMWare Image with 2.3 release
+
+* [[Vmware Image]]
+
+## VirtualBox image
 
 * [[VirtualBox Image]]
+
 
 ## Guides
 
