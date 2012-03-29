@@ -27,14 +27,10 @@ Repository Branches:
 
 * [[Read this before you submit an issue]]
 
-## VMWare Image with 2.3 release
+## VM image with deployed application
 
 * [[Vmware Image]]
-
-## VirtualBox image
-
 * [[VirtualBox Image]]
-
 
 ## Guides
 
