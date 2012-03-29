@@ -4,9 +4,9 @@ VirtualBox also support
 
 Access to virtual machine:
 
-user: notroot
+    user: notroot
 
-pass: gitlabhq
+    pass: gitlabhq
 
 [Debian (700 MB)](http://gitlabhq.com/vert.zip)
 
