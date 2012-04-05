@@ -29,6 +29,11 @@ If your issue *is* a bug it will find its way from the mailinglist to Github Iss
 
 By posting your question or issue to the proper location, you allow the development team to focus on development of GitlabHQ (including fixing bugs).
 
+
+## When post an issue
+
+[[Issue format]]
+
 ## Thanks!
 
 By taking the time to ask your question in the right place, you give the development team more time to develop GitlabHQ into a better product for us all.
