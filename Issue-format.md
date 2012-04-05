@@ -7,4 +7,4 @@ All issues should respond to this format:
 > 
 > ***
 > 
-> Current version (or commit id) of application, OS, Browser
+> Current version (or commit id) of application, OS
