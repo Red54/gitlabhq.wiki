@@ -1,7 +1,7 @@
 All issues should respond to this format:
 
 > 
-> ### Header explaining if its a bug or feature reques
+> ### Header explaining if its a bug or feature reques + title
 > 
 > Content with bug description and logs if necessary
 > 
