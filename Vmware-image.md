@@ -1,8 +1,8 @@
 Access to virtual machine:
 
-    user: notroot
+    user: root
 
-    pass: gitlabhq
+    pass: thoughtpolice
 
 [Debian (700 MB)](http://gitlabhq.com/vert.zip)
 
