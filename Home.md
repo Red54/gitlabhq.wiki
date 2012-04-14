@@ -1,10 +1,3 @@
-![Screenshot](https://github.com/downloads/gitlabhq/gitlabhq/gl_bootstrap.png)
-
-
-***
-
-
- 
 ## GitLab — Keep & manage your code on your own server
 
 Repository Branches:
@@ -12,9 +5,10 @@ Repository Branches:
  * `master`   - latest changes, less stability
  * `stable`   - v2.3 | latest stable version (Recommended)
 
-## [Install for `master`](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
+### [Install for `master`](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
 
-## [Install for stable version](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
+
+### [Install for stable version](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
 
 ## Update
 * [[From 2.2 to 2.3]]
