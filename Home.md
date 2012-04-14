@@ -7,8 +7,8 @@ Repository Branches:
 
 ## Install
 
-* #### [Install for master](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
-* #### [Install for stable version](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
+* [Install for master](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
+* [Install for stable version](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
 
 ***
 
