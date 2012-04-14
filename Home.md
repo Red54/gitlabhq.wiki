@@ -8,7 +8,7 @@ Repository Branches:
 ## Install
 
 #### [Install for master](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
-#### [Install for stable version - recommended](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
+#### [Install for stable version (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
 
 ## Update
 * [[From 2.2 to 2.3]]
