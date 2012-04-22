@@ -11,6 +11,7 @@ Repository Branches:
 #### [Install for stable version (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
 
 ## Update
+* [[From 2.3 to 2.4]]
 * [[From 2.2 to 2.3]]
 
 ## Issues
