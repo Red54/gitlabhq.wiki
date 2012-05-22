@@ -1,4 +1,4 @@
-### 1. Stop server
+### 1. Stop server & resque
 
 
 ### 2. Update code & db
