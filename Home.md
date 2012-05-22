@@ -1,3 +1,5 @@
+_v2.5 released_
+
 ## GitLab — Keep & manage your code on your own server
 
 ![Screen](http://gitlabhq.com/ns_small.png)
