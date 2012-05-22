@@ -3,7 +3,7 @@
 Repository Branches:
 
  * `master`   - latest changes, less stability
- * `stable`   - v2.4.2 | latest stable version (Recommended)
+ * `stable`   - v2.5.0 | latest stable version (Recommended)
 
 ## Install
 
