@@ -3,7 +3,12 @@
 
 ### 2. Update code & db
 
+
 ```bash
+# You may want to add 
+# sudo -H -u gitlab 
+# before each script
+
 # Get latest code
 git pull origin stable
 
