@@ -1,5 +1,7 @@
 ## GitLab — Keep & manage your code on your own server
 
+![Screen](http://gitlabhq.com/ns_small.png)
+
 Repository Branches:
 
  * `master`   - latest changes, less stability
