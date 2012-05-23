@@ -12,10 +12,12 @@
 # Get latest code
 git pull origin stable
 
-gem update --system
-
 # Install libs
 bundle install --without development test
+
+# If you have problem with bundle install like
+# Could not find carrierwave-0.6.2 in any of the sources
+gem update --system
 
 # update db
 bundle exec rake db:migrate RAILS_ENV=production
