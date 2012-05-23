@@ -12,6 +12,8 @@
 # Get latest code
 git pull origin stable
 
+gem update --system
+
 # Install libs
 bundle install --without development test
 
