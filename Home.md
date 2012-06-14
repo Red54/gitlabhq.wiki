@@ -2,7 +2,7 @@ _v2.5 released_
 
 ## GitLab — Keep & manage your code on your own server
 
-![Screen](http://blog.gitlabhq.com/wp-content/gallery/v2-5/file.png)
+![Screen](https://github.com/downloads/gitlabhq/gitlabhq/gitlab.jpg)
 
 Repository Branches:
 
