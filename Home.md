@@ -24,13 +24,9 @@ Repository Branches:
 
 * [[Read this before you submit an issue]]
 
-## VM image with deployed application
-
-* [[Vmware Image]]
-* [[VirtualBox Image]]
-
 ## Guides
 
+* [[Setting up LDAP auth]]
 * [[Export existing repositories to gitlab]]
 * [[Update]]
   - [[From 2.2 to 2.3]]
@@ -39,7 +35,13 @@ Repository Branches:
   - [[From 2.0 to 2.2]]
   - [[From Pratica to Pronto]]
   - [[From Pronto to Moderno]]
-* [[Setting up LDAP auth]]
+
+
+## VM image with deployed application
+
+* [[Vmware Image]]
+* [[VirtualBox Image]]
+
 
 ## Links
 
