@@ -36,7 +36,7 @@ Repository Branches:
   - [[From 2.0 to 2.2]]
   - [[From Pratica to Pronto]]
   - [[From Pronto to Moderno]]
-* [Unofficial CentOS guide for 2.5](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
+* [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
 
 ## VM image with deployed application
 
