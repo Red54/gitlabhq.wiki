@@ -28,6 +28,7 @@ Repository Branches:
 ## Guides
 
 * [[Setting up LDAP auth]]
+* [[Protect /info/resque]]
 * [[Export existing repositories to gitlab]]
 * [[Update]]
   - [[From 2.2 to 2.3]]
