@@ -24,6 +24,7 @@ Repository Branches:
 ## Issues
 
 * [[Read this before you submit an issue]]
+* [[Pull Request requirements]]
 
 ## Guides
 
