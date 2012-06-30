@@ -17,6 +17,9 @@ password: 5iveL!fe
 
 ```
 ruby ~/dev.rb
+
+# Export display for selenium tests
+export DISPLAY=:99
 ```
 
 ### 4. Setup dev env
