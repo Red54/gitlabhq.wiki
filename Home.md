@@ -43,7 +43,6 @@ Repository Branches:
 
 ## VM image with deployed application
 
-* [[Vmware Image]]
 * [[VirtualBox Image]]
 
 
