@@ -1,5 +1,7 @@
 ### Coming soon!
 
+### Contain GITLAB setup Jun 30, vim, git. 
+
 ### 1. Download VM image & start it
 
 [Ubuntu Server 12.04 x86](http://)
