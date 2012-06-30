@@ -32,7 +32,8 @@ export DISPLAY=:99
 
 ```
 ssh-keygen -t rsa
-sudo -H -u git gitosis-init < ~/.ssh/id_rsa.pub
+sudo cp /home/gitlab/.ssh/id_rsa.pub /home/git/gitlab.pub
+sudo -u git -H sh -c "PATH=/home/git/bin:$PATH; gl-setup -q /home/git/gitlab.pub"
 ```
 
 ### 5. Access web server
