@@ -4,7 +4,7 @@
 
 ### 1. Download VM image & start it
 
-[Ubuntu Server 12.04 x86](http://)
+[Ubuntu Server 12.04 x86](http://dl.dropbox.com/u/71600828/GITLAB.ova)
 
 ### 2. Use ssh access to dev vm
 
