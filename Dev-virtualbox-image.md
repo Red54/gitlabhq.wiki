@@ -1,5 +1,3 @@
-### Coming soon!
-
 ### Contain GITLAB setup Jun 30, vim, git. 
 
 ### 1. Download VM image & start it
@@ -36,7 +34,7 @@ sudo cp /home/gitlab/.ssh/id_rsa.pub /home/git/gitlab.pub
 sudo -u git -H sh -c "PATH=/home/git/bin:$PATH; gl-setup -q /home/git/gitlab.pub"
 ```
 
-### 5. Access web server
+### 5. Access web server http://vm.ip:9999/
 
 ```
 Admin login details for webUI
