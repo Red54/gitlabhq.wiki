@@ -31,6 +31,7 @@ Repository Branches:
 
 * [[Setting up LDAP auth]]
 * [[Protect /info/resque]]
+* [API](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
 * [[Export existing repositories to gitlab]]
 * [[Update]]
   - [[From 2.2 to 2.3]]
