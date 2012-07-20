@@ -30,6 +30,7 @@ Repository Branches:
 ## Guides
 
 * [[Setting up LDAP auth]]
+* [[Migrate To MySQL]]
 * [[Protect /info/resque]]
 * [API](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
 * [[Export existing repositories to gitlab]]
