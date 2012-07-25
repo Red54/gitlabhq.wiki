@@ -15,7 +15,7 @@ We only accept pull requests if:
 * Its a quality code
 * We like it :)
 
-## Running specs
+## Running tests
 
 To run the specs for Gitlab, you need to run seeds for test db.
 
@@ -25,3 +25,8 @@ To run the specs for Gitlab, you need to run seeds for test db.
 Then you can run the test suite with rake:
 
     rake spec
+
+And you can run feature tests:
+
+    cucumber
+
