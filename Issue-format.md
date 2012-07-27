@@ -1,11 +1,10 @@
 All issues should respond to this format:
 
 > 
-> ### Header explaining if its a bug or feature reques + title
+> ### 1. Header explaining if its a bug or feature reques + title
 > 
-> Content with bug description and logs if necessary. 
-> If UI -> provide a screenshot please
+> ### 2. Content with bug description and logs if necessary. If UI -> provide a screenshot please
 > 
 > ***
 > 
-> Current version (or commit id) of application, OS
+> ### 3. Current version (or commit id) of application, OS
