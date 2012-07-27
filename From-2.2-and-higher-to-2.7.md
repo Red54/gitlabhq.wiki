@@ -14,7 +14,7 @@ gem update --system
 cp config/gitlab.yml.example config/gitlab.yml 
 
 # Install gems
-bundle install
+bundle install --without development test
 
 # Migrate db
 bundle exec rake db:migrate RAILS_ENV=production
