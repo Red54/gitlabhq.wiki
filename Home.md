@@ -31,6 +31,7 @@ Repository Branches:
 
 ## Guides
 
+* [Trouble-Shooting-Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [[Setting up LDAP auth]]
 * [[Migrate To MySQL]]
 * [[Protect /info/resque]]
