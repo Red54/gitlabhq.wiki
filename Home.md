@@ -24,6 +24,11 @@ Repository Branches:
 * [[Issue format]]
 * [[Pull Request requirements]]
 
+## Contribute
+
+* [[Contribute]]
+* [Developer VirtualBox Image](https://github.com/gitlabhq/developer-vm)
+
 ## Guides
 
 * [Trouble-Shooting-Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
@@ -40,8 +45,6 @@ Repository Branches:
 
 
 ## Links
-
-* [[Contribute]]
 * [Demo](http://gitlabhq.com/demo.html)
 * [Blog](http://blog.gitlabhq.com/)
 
