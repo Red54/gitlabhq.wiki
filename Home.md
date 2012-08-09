@@ -16,11 +16,6 @@ Repository Branches:
 
 ## Update
 * [[From 2.6.x to 2.7.0]]
-* [[From 2.5.0 to 2.6.0]]
-* [[From 2.4.1 to 2.5.0]]
-* [[From 2.4 to 2.4.1]]
-* [[From 2.3 to 2.4]]
-* [[From 2.2 to 2.3]]
 * [[From 2.2 and higher to 2.7]]
 
 ## Issues
