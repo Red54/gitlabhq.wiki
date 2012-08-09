@@ -22,12 +22,12 @@ Repository Branches:
 
 * [[Read this before you submit an issue]]
 * [[Issue format]]
-* [[Pull Request requirements]]
 
 ## Contribute
 
 * [[Contribute]]
 * [Developer VirtualBox Image](https://github.com/gitlabhq/developer-vm)
+* [[Pull Request requirements]]
 
 ## Guides
 
