@@ -48,7 +48,7 @@ Repository Branches:
 
 ## VM image with deployed application
 
-* [[Dev VirtualBox Image]]
+* [Developer VirtualBox Image](https://github.com/gitlabhq/developer-vm)
 * [[VirtualBox Image]]
 
 
