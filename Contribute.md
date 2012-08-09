@@ -15,6 +15,8 @@ We only accept pull requests if:
 * Its a quality code
 * We like it :)
 
+## [You may need a developer VM](https://github.com/gitlabhq/developer-vm)
+
 ## Running tests
 
 To run the specs for Gitlab, you need to run seeds for test db.
@@ -26,7 +28,6 @@ Then you can run the test suite with rake:
 
     rake spec
 
-And you can run feature tests:
+And you also need to run feature tests:
 
     cucumber
-
