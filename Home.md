@@ -29,16 +29,8 @@ Repository Branches:
 * [Trouble-Shooting-Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [[Setting up LDAP auth]]
 * [[Migrate To MySQL]]
-* [[Protect /info/resque]]
 * [API](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
 * [[Export existing repositories to gitlab]]
-* [[Update]]
-  - [[From 2.2 to 2.3]]
-  - [[From 2.1 to 2.2]]
-  - [[From 2.0 to 2.1]]
-  - [[From 2.0 to 2.2]]
-  - [[From Pratica to Pronto]]
-  - [[From Pronto to Moderno]]
 * [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
 
 ## VM image with deployed application
@@ -52,7 +44,6 @@ Repository Branches:
 * [[Contribute]]
 * [Demo](http://gitlabhq.com/demo.html)
 * [Blog](http://blog.gitlabhq.com/)
-
 
 ## Contact
 
