@@ -26,8 +26,5 @@ To run the specs for Gitlab, you need to run seeds for test db.
 
 Then you can run the test suite with rake:
 
-    rake spec
+    rake gitlab:test
 
-And you also need to run feature tests:
-
-    cucumber
