@@ -1,4 +1,4 @@
-_v2.7 released_
+_v2.8 released_
 
 ## GitLab — Keep & manage your code on your own server
 
@@ -7,7 +7,7 @@ _v2.7 released_
 Repository Branches:
 
  * `master`   - latest changes, less stability
- * `stable`   - v2.7.0 | latest stable version (Recommended)
+ * `stable`   - v2.8.0 | latest stable version (Recommended)
 
 ## Install
 
