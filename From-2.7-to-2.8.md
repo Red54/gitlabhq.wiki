@@ -15,8 +15,11 @@ sudo -u gitlab bundle install --without development test
 sudo -u gitlab bundle exec rake db:migrate RAILS_ENV=production
 
 # update gitolite hooks
-sudo -u gitlab bundle exec rake gitlab:gitolite:write_hooks RAILS_ENV=production
+sudo cp ./lib/hooks/post-receive /home/git/share/gitolite/hooks/common/post-receive
+sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
 
+# Check app status
+sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
 ```
 
 ### 3. Start web server & Resque
