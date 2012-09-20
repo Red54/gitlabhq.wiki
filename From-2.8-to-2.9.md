@@ -18,7 +18,6 @@ bundle exec rake db:migrate RAILS_ENV=production
 # Check APP Status
 bundle exec rake gitlab:app:status RAILS_ENV=production
 
-# Checkout 
 ```
 
 Compare your config/gitlab.yml & config/gitlab.yml.example for new settings
