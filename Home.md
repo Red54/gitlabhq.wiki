@@ -18,7 +18,7 @@ Repository Branches:
 * [[From 2.8 to 2.9]]
 * [[From 2.7 to 2.9]]
 * [[From 2.6.x to 2.9.0]]
-* [[From 2.2 and higher to 2.7]]
+* [[From 2.2 and higher to 2.9]]
 
 ## Issues
 
