@@ -20,6 +20,14 @@ sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
 
 # Check app status
 sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
+
+
 ```
+
+
+Compare your config/gitlab.yml & config/gitlab.yml.example for new settings
+
+__Especially for LDAP__
+
 
 ### 3. Start web server & Resque
