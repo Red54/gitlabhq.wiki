@@ -29,8 +29,11 @@ sudo cp ./lib/hooks/post-receive /home/git/.gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
 
 # set valid path to hooks in gitlab.yml in git_host section
-# like
+# like this
 git_host:
+  # gitolite 2
+  hooks_path: /home/git/share/gitolite/hooks
+  # gitolite 3
   hooks_path: /home/git/.gitolite/hooks/
 
 
