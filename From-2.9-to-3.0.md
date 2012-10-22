@@ -10,7 +10,7 @@
 git pull origin stable
 
 # Install gems
-bundle install --without development test
+bundle install --without development test postgres
 
 # Migrate db
 bundle exec rake db:migrate RAILS_ENV=production
