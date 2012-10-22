@@ -10,7 +10,7 @@
 sudo -u gitlab git pull origin stable
 
 # Install libs
-sudo -u gitlab bundle install --without development test
+sudo -u gitlab bundle install --without development test postgres
 
 # update db
 sudo -u gitlab bundle exec rake db:migrate RAILS_ENV=production
