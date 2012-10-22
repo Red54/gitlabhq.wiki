@@ -19,8 +19,15 @@ sudo -u gitlab bundle exec rake db:migrate RAILS_ENV=production
 cp config/gitlab.yml.example config/gitlab.yml
 
 # update gitolite hooks
+
+# GITOLITE v2:
 sudo cp ./lib/hooks/post-receive /home/git/share/gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
+
+# GITOLITE v3:
+sudo cp ./lib/hooks/post-receive /home/git/.gitolite/hooks/common/post-receive
+sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
+
 
 # Make some changes to gitolite config
 # For more information visit https://github.com/gitlabhq/gitlabhq/pull/1719
