@@ -22,6 +22,10 @@ cp config/gitlab.yml.example config/gitlab.yml
 sudo cp ./lib/hooks/post-receive /home/git/share/gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
 
+# Make some changes to gitolite config
+# For more information visit https://github.com/gitlabhq/gitlabhq/pull/1719
+sudo -u git -H sed -i "s/\(GIT_CONFIG_KEYS\s*=>*\s*\).\{2\}/'\.\*'/g" /home/git/.gitolite.rc
+
 # Check app status
 sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
 
