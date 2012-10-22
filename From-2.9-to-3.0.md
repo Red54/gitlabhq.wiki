@@ -24,9 +24,6 @@ bundle exec rake gitlab:app:status RAILS_ENV=production
 
 ```
 
-Compare your config/gitlab.yml & config/gitlab.yml.example for new settings
-
-__Especially for LDAP__
 
 ### 3. Start all
 
