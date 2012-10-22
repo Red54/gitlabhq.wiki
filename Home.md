@@ -1,4 +1,4 @@
-_v2.9 released_
+_v3.0 released_
 
 ## GitLab — Keep & manage your code on your own server
 
@@ -7,7 +7,7 @@ _v2.9 released_
 Repository Branches:
 
  * `master`   - latest changes, less stability
- * `stable`   - v2.9.1 | latest stable version (Recommended)
+ * `stable`   - v3.0.0 | latest stable version (Recommended)
 
 ## Install
 
@@ -17,10 +17,6 @@ Repository Branches:
 ## Update
 * [[From-2.9-to-3.0]]
 * [[From-2.6-to-3.0]]
-* [[From 2.8 to 2.9]]
-* [[From 2.7 to 2.9]]
-* [[From 2.6.x to 2.9.0]]
-* [[From 2.2 and higher to 2.9]]
 
 ## Issues
 
