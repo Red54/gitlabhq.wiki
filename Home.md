@@ -55,3 +55,11 @@ If need help - ask us on twitter - `@gitlabhq` or use github issues
 ## Wiki
 
 We are interested in good docs. If you have some fixes - send it to us with email
+
+
+## OLD LINKS:
+
+* [[From 2.8 to 2.9]]
+* [[From 2.7 to 2.9]]
+* [[From 2.6.x to 2.9.0]]
+* [[From 2.2 and higher to 2.9]]
