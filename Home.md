@@ -22,7 +22,7 @@ Repository Branches:
 
 ### Extras
 * [[Setting up LDAP auth]]
-* [[Migrate To MySQL]]
+* [[Migrate from SQLite to MySQL]]
 
 ### Unofficial installation guides
 These have been reported to work, but we can't guarantee it this stays this way.
