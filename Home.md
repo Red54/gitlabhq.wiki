@@ -17,6 +17,7 @@ Repository Branches:
 ## Update
 * [[From-2.9-to-3.0]]
 * [[From-2.6-to-3.0]]
+* [[Update gitolite]]
 
 ## Issues
 
