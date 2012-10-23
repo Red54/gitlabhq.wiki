@@ -1,4 +1,8 @@
-GitlabHQ is developed by a small core team of developers who like to spend their time making GitlabHQ a better product for you. Due to this we may not respond personally to issues you open. Don't worry, we read them all and we will work hard to get them fixed as soon as possible.
+GitLab is developed by a small core team of developers who like to spend their time making GitLab a better product for you. If you open a new issue in the issue tracker, please be patient as we may not be able to respond to it immediately. But don't worry, we read them all and we will work hard to get in touch with you or to fix them as soon as possible.
+
+## Ruling out common errors
+
+Some errors are common and it may so happen, that you are not the only one who stumbled over a particular issue. We have [collected several of those and documented quick solutions](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide) for them.
 
 ## Where to post your issue
 
