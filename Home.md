@@ -11,24 +11,25 @@ Repository Branches:
 
 ## Installation and Configuration
 
-### Fresh Installations
+### Fresh Install
 * [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
 * [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
 
-### Update from a prvious release
+### Update from a Previous Release
 * [[From-2.9-to-3.0]]
 * [[From-2.6-to-3.0]]
 * [[Update gitolite]]
 
-### Unofficial installation guides
-These have been reported to work, but we can't guarantee it this stays this way. **Use them with caution.**
-
-* [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
-* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
-
 ### Extras
 * [[Setting up LDAP auth]]
 * [[Migrate To MySQL]]
+
+### Unofficial installation guides
+These have been reported to work, but we can't guarantee it this stays this way.
+**Use them with caution.**
+
+* [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
+* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
 
 ## Issues
 
