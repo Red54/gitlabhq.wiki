@@ -20,7 +20,7 @@ bundle exec rake db:migrate RAILS_ENV=production
 sudo -u git -H sed -i "s/\(GIT_CONFIG_KEYS\s*=>*\s*\).\{2\}/\1'\.\*'/g" /home/git/.gitolite.rc
 
 # If you still use gitolite v2
-# sudo -u git -H sed -i 's/\(GL_GITCONFIG_KEYS\s*=>*\s*\).\{2\}/\1"\.\*"/g' /home/git/.gitolite.rc
+sudo -u git -H sed -i 's/\(GL_GITCONFIG_KEYS\s*=>*\s*\).\{2\}/\1"\.\*"/g' /home/git/.gitolite.rc
 
 # Check APP Status
 bundle exec rake gitlab:app:status RAILS_ENV=production
