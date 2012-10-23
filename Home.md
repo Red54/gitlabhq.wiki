@@ -33,6 +33,8 @@ These have been reported to work, but we can't guarantee it this stays this way.
 
 ## Issues
 
+If you encountered an issue with GitLab, please follow the [[Issue Submission Guide]] to help us help you.
+It will guide you through a series of steps to rule out some common errors and help you gather and submit all the relevant information about your particular issue, in order for us to help you as quickly as possible.
 * [Trouble-Shooting-Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [[Read this before you submit an issue]]
 * [[Issue format]]
