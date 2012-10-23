@@ -36,8 +36,16 @@ By posting your question or issue to the proper location, you allow the developm
 
 ## When post an issue
 
-[[Issue format]]
+Please use the following outline for new issue submissions
+
+> ### 1. Header explaining if its a bug or feature reques + title
+> 
+> ### 2. Content with bug description and logs if necessary. If UI -> provide a screenshot please
+> 
+> ***
+> 
+> ### 3. Current version (or commit id) of application, OS
 
 ## Thanks!
 
-By taking the time to ask your question in the right place, you give the development team more time to develop GitlabHQ into a better product for us all.
+By taking the time to ask your question in the right place, you give the development team more time to develop GitLab into a better product for us all.
