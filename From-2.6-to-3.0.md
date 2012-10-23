@@ -39,7 +39,13 @@ git_host:
 
 # Make some changes to gitolite config
 # For more information visit https://github.com/gitlabhq/gitlabhq/pull/1719
-sudo -u git -H sed -i "s/\(GIT_CONFIG_KEYS\s*=>*\s*\).\{2\}/'\.\*'/g" /home/git/.gitolite.rc
+
+# gitolite v2
+sudo -u git -H sed -i 's/\(GL_GITCONFIG_KEYS\s*=>*\s*\).\{2\}/\1"\.\*"/g' /home/git/.gitolite.rc
+
+# gitlite v3
+sudo -u git -H sed -i "s/\(GIT_CONFIG_KEYS\s*=>*\s*\).\{2\}/\1'\.\*'/g" /home/git/.gitolite.rc
+
 
 # Check app status
 sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
