@@ -23,6 +23,7 @@ Repository Branches:
 ### Extras
 * [[Setting up LDAP auth]]
 * [[Migrate from SQLite to MySQL]]
+* [[GitLab Under the Hood]]
 
 ### Unofficial installation guides
 These have been reported to work, but we can't guarantee it this stays this way.
@@ -38,6 +39,7 @@ It will guide you through a series of steps to rule out some common errors and h
 
 ## Contribute
 
+* [[GitLab Under the Hood]]
 * [[Contribute]]
 * [Developer VirtualBox Image](https://github.com/gitlabhq/developer-vm)
 * [[Pull Request requirements]]
