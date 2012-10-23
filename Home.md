@@ -9,18 +9,30 @@ Repository Branches:
  * `master`   - latest changes, less stability
  * `stable`   - v3.0.1 | latest stable version (Recommended)
 
-## Install
+## Installation and Configuration
 
-#### [Install for master](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
-#### [Install for stable version (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
+### Fresh Installations
+* [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
+* [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
 
-## Update
+### Update from a prvious release
 * [[From-2.9-to-3.0]]
 * [[From-2.6-to-3.0]]
 * [[Update gitolite]]
 
+### Unofficial installation guides
+These have been reported to work, but we can't guarantee it this stays this way. **Use them with caution.**
+
+* [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
+* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
+
+### Extras
+* [[Setting up LDAP auth]]
+* [[Migrate To MySQL]]
+
 ## Issues
 
+* [Trouble-Shooting-Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [[Read this before you submit an issue]]
 * [[Issue format]]
 
@@ -33,11 +45,9 @@ Repository Branches:
 ## Guides
 
 * [Trouble-Shooting-Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
-* [[Setting up LDAP auth]]
-* [[Migrate To MySQL]]
 * [API](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
 * [[Export existing repositories to gitlab]]
-* [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
+
 
 ## VM image with deployed application
 
