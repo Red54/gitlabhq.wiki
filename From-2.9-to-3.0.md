@@ -1,1 +1,1 @@
-While github wiki has escaping issues use [next link](https://github.com/gitlabhq/gitlabhq/issues/1784) for update instuctions:
+## While github wiki has escaping issues use [next link](https://github.com/gitlabhq/gitlabhq/issues/1784) for update instuctions:
