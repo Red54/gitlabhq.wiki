@@ -19,4 +19,3 @@ In GitLab 2.9.x there was a bug which can lead to bad consequences such as #1754
 
 
 That's all.
-That steps related to users who wants to update gitolite v2 to v3.
