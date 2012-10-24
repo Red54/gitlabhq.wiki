@@ -3,7 +3,7 @@ In GitLab 2.9.x there was a bug which can lead to bad consequences such as #1754
 1. backup all repositories. Just copy /home/git/repositories/* elsewhere.
 2. Install new gitolite. See https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md
 3. copy repositories back.
-4. sudo -u gitlab -H bundle exec rake gitlab:gitolite:update_keys && sudo -u gitlab -H bundle exec rake gitlab:gitolite:update_repos 
+4. sudo -u gitlab -H bundle exec rake gitlab:gitolite:update_keys RAILS_ENV=production && sudo -u gitlab -H bundle exec rake gitlab:gitolite:update_repos RAILS_ENV=production
 
 5.
 
