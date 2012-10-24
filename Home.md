@@ -1,4 +1,4 @@
-_v3.0.2 released_
+__v3.0.2 released__
 
 ## GitLab — Keep & manage your code on your own server
 
