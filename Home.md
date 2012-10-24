@@ -1,4 +1,4 @@
-_v3.0.1 released_
+_v3.0.2 released_
 
 ## GitLab — Keep & manage your code on your own server
 
@@ -7,7 +7,7 @@ _v3.0.1 released_
 Repository Branches:
 
  * `master`   - latest changes, less stability
- * `stable`   - v3.0.1 | latest stable version (Recommended)
+ * `stable`   - v3.0.2 | latest stable version (Recommended)
 
 ## Installation and Configuration
 
