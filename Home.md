@@ -21,6 +21,8 @@ Repository Branches:
 * [[Update gitolite]]
 
 ### Extras
+* [GitLab recipes](https://github.com/gitlabhq/gitlab-recipes)
+* [For Developers](https://github.com/gitlabhq/gitlabhq/blob/master/doc/development.md)
 * [[Setting up LDAP auth]]
 * [[Migrate from SQLite to MySQL]]
 * [[GitLab Under the Hood]]
