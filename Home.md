@@ -13,7 +13,7 @@ Repository Branches:
 
 ### Fresh Install
 * [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
-* [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/installation.md)
+* [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md)
 
 ### Update from a Previous Release
 * [[From-2.9-to-3.0]]
