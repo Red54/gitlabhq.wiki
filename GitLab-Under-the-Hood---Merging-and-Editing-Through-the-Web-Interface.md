@@ -7,10 +7,11 @@ In order to do direct repository manipulation, GitLab has its own clones of your
 Before each action, a satellite will be locked for the duration of each action. It will be prepared for the following action by resetting all uncommitted changes and fetching the latest commits from Gitolite.
 After that, the currently logged in user is set to author the following action. Then finally, the desired action is carried out.
 
-E.g. see how automerges work in [lib/gitlab/merge.rb](
-https://github.com/gitlabhq/gitlabhq/blob/master/lib/gitlab/merge.rb).
+You can see how satellites work in [lib/gitlab/satellite/satellite.rb](https://github.com/gitlabhq/gitlabhq/blob/master/lib/gitlab/satellite/satellite.rb). Any action that is performed in satellites is derived from [lib/gitlab/satellite/action.rb](https://github.com/gitlabhq/gitlabhq/blob/master/lib/gitlab/satellite/action.rb) (e.g. [merge_action.rb](https://github.com/gitlabhq/gitlabhq/blob/master/lib/gitlab/satellite/merge_action.rb) for automerges).
 
 # What are they used for?
+
+All actions performed on satellites reside in [lib/gitlab/satellite](https://github.com/gitlabhq/gitlabhq/tree/master/lib/gitlab/satellite).
 
 As of v3.0 they are used for
 
