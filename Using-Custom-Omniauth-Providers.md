@@ -8,3 +8,8 @@ This are fairly general and you will need to figure out the exact details from t
 * Run `sudo -u gitlab -H bundle install` to install the gems
 * Add provider specific configuration options to your `config/gitlab.yml` (you can use the [auth providers section of the example config](https://github.com/gitlabhq/gitlabhq/blob/master/config/gitlab.yml.example#L53) as a reference)
 * Restart GitLab
+
+# Examples
+
+If you have successfully set up a provider that is not shipped with GitLab itself, please tell us how.
+You can help others in the same situation by providing [configuration details in the public Wiki](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Working-Custom-Omniauth-Provider-Configurations).
