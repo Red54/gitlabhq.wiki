@@ -35,12 +35,20 @@ sudo -u git -H ln -s -f /home/git/.gitolite/hooks/common/post-receive /home/git/
 # Rewrite hooks in all projects to symlink gitolite hook
 sudo -u git -H lib/support/rewrite-hooks.sh
 
+```
+
+### 4. Check app status
+
+```bash
+
 # Check APP Status
 sudo -u gitlab -H bundle exec rake gitlab:app:status RAILS_ENV=production
+
+
 
 ```
 
 
-### 4. Start all 
+### 5. Start all 
 
     sudo service gitlab start
