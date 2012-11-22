@@ -12,7 +12,7 @@ Repository Branches:
 ## Installation and Configuration
 
 ### Fresh Install
-* [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/installation.md)
+* [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/install/installation.md)
 * [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md)
 
 ### Update from a Previous Release
