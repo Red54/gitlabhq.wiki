@@ -43,7 +43,7 @@ sudo -u gitlab -H vim lib/support/rewrite-hooks.sh
 # 2. Run script
 sudo -u git -H lib/support/rewrite-hooks.sh
 ```
-```
+
 
 ### 4. Check app status
 
