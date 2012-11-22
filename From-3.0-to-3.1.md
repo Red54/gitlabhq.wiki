@@ -1,10 +1,11 @@
 __IMPORTANT!__ 
 
 In this release we also moved Resque jobs under own gitlab namespace. 
-Despite a lot of advantages it requires from our users an attention while updating. 
-You need to replace gitolite post-receive hook with new one. 
+Despite a lot of advantages it requires from our users to replace __gitolite post-receive hook with new one__. 
+
 Most of projects has post-receive file as symlink to gitolite /home/git/.gitolite/hooks/post-receive. 
 But some of them may have a real file. In this case you should rewrite it with symlink to gitolite hook. 
+
 I wrote a bash script which will do it automatically for you. Just make sure all path inside is valid for you
 
 
