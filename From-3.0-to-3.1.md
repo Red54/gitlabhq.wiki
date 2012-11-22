@@ -32,14 +32,17 @@ sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
 # make symlink to gitolite hook in every repo like 
 sudo -u git -H ln -s -f /home/git/.gitolite/hooks/common/post-receive /home/git/repositories/projectname.git/hooks/post-receive
 
-# Rewrite hooks in all projects to symlink gitolite hook
+```
 
-1. Check for valid path
+#### Rewrite hooks in all projects to symlink gitolite hook
+
+```bash
+# 1. Check for valid path
 sudo -u gitlab -H vim lib/support/rewrite-hooks.sh
 
-2. Run script
+# 2. Run script
 sudo -u git -H lib/support/rewrite-hooks.sh
-
+```
 ```
 
 ### 4. Check app status
