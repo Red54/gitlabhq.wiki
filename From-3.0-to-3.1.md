@@ -7,7 +7,8 @@
 ```bash
 
 # Get latest code
-sudo -u gitlab -H git pull origin stable
+sudo -u gitlab -H git fetch
+sudo -u gitlab -H git checkout v3.1.0
 
 # Install new charlock_holmes
 sudo gem install charlock_holmes --version '0.6.9'
