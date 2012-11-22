@@ -21,7 +21,7 @@ sudo -u gitlab -H bundle exec rake db:migrate RAILS_ENV=production
 
 ```
 
-### 3. Update post-receive hooks (gitolite v3)
+### 3. Update post-receive hooks(replace all path to hooks according to your gitolite version)
 
 ```bash
 
