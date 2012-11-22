@@ -1,6 +1,6 @@
 __IMPORTANT!__ 
 
-In this release we also moved Resque jobs under own gitlab namespace. 
+In this release we moved Resque jobs under own gitlab namespace. 
 
 Despite a lot of advantages it requires from our users to __replace gitolite post-receive hook with new one__. 
 
