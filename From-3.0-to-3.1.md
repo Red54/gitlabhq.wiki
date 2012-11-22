@@ -9,6 +9,7 @@ But some of them may have a real file. In this case you should rewrite it with s
 
 I wrote a bash script which will do it automatically for you. Just make sure all path inside is valid for you
 
+- - -
 
 ### 1. Stop server & resque
 
