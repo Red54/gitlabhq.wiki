@@ -26,8 +26,9 @@ sudo -u gitlab -H git checkout v3.1.0
 # Install new charlock_holmes
 sudo gem install charlock_holmes --version '0.6.9'
 
-# Install gems
-sudo -u gitlab -H bundle install --without development test postgres
+# Install gems for MySQL
+sudo -u gitlab -H bundle install --without development test postgres sqlite
+
 
 # Migrate db
 sudo -u gitlab -H bundle exec rake db:migrate RAILS_ENV=production
