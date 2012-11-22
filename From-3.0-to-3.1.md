@@ -2,7 +2,7 @@
 
     sudo service gitlab stop
 
-### 2. Follow instructions
+### 2. Update GitLab
 
 ```bash
 
@@ -17,6 +17,13 @@ sudo -u gitlab -H bundle install --without development test postgres
 
 # Migrate db
 sudo -u gitlab -H bundle exec rake db:migrate RAILS_ENV=production
+
+
+```
+
+### 3. Update post-receive hooks
+
+```bash
 
 # Rewrite hook
 sudo cp ./lib/hooks/post-receive /home/git/.gitolite/hooks/common/post-receive
@@ -34,6 +41,6 @@ sudo -u gitlab -H bundle exec rake gitlab:app:status RAILS_ENV=production
 ```
 
 
-### 3. Start all 
+### 4. Start all 
 
     sudo service gitlab start
