@@ -44,6 +44,10 @@ sudo -u gitlab -H bundle exec rake db:migrate RAILS_ENV=production
 sudo cp ./lib/hooks/post-receive /home/git/.gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
 
+# gitolite 2
+sudo cp ./lib/hooks/post-receive /home/git/share/gitolite/hooks/common/post-receive
+sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
+
 ```
 
 #### Rewrite hooks in all projects to symlink gitolite hook
