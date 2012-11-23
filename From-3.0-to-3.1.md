@@ -38,19 +38,17 @@ sudo -u gitlab -H bundle exec rake db:migrate RAILS_ENV=production
 
 ### 3. Update post-receive hooks 
 
-```bash
+#### Gitolite 3
 
+Step 1: Rewrite post-receive hook
+
+```bash
 # Rewrite hook for gitolite 3
 sudo cp ./lib/hooks/post-receive /home/git/.gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
-
-# gitolite 2
-sudo cp ./lib/hooks/post-receive /home/git/share/gitolite/hooks/common/post-receive
-sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
-
 ```
 
-#### Rewrite hooks in all projects to symlink gitolite hook
+Step 2: Rewrite hooks in all projects to symlink gitolite hook
 
 ```bash
 # 1. Check for valid path
@@ -60,6 +58,37 @@ sudo -u gitlab -H vim lib/support/rewrite-hooks.sh
 sudo -u git -H lib/support/rewrite-hooks.sh
 ```
 
+#### Gitolite v2
+
+Step 1: rewrite post-receive hook for gitolite 2
+
+```
+sudo cp ./lib/hooks/post-receive /home/git/share/gitolite/hooks/common/post-receive
+sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
+
+```
+
+Step 2: Replace symlinks in project to valid place
+
+```bash
+#!/bin/bash
+src="/home/git/repositories"
+for dir in `ls "$src/"`
+do
+  if [ -d "$src/$dir" ]; then
+
+    if [ "$dir" = "gitolite-admin.git" ]
+    then
+      continue 
+    fi
+
+    project_hook="$src/$dir/hooks/post-receive"
+    gitolite_hook="/home/git/share/gitolite/hooks/common/post-receive"
+
+    ln -s -f $gitolite_hook $project_hook
+  fi
+done
+``` 
 
 ### 4. Check app status
 
