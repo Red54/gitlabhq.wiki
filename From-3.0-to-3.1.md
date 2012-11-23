@@ -65,30 +65,29 @@ Step 1: rewrite post-receive hook for gitolite 2
 ```
 sudo cp ./lib/hooks/post-receive /home/git/share/gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
-
 ```
 
 Step 2: Replace symlinks in project to valid place
 
-```bash
-#!/bin/bash
-src="/home/git/repositories"
-for dir in `ls "$src/"`
-do
-  if [ -d "$src/$dir" ]; then
 
-    if [ "$dir" = "gitolite-admin.git" ]
-    then
-      continue 
-    fi
+    #!/bin/bash
+    src="/home/git/repositories"
+    for dir in `ls "$src/"`
+    do
+      if [ -d "$src/$dir" ]; then
+    
+        if [ "$dir" = "gitolite-admin.git" ]
+        then
+          continue 
+        fi
+    
+        project_hook="$src/$dir/hooks/post-receive"
+        gitolite_hook="/home/git/share/gitolite/hooks/common/post-receive"
+    
+        ln -s -f $gitolite_hook $project_hook
+      fi
+    done
 
-    project_hook="$src/$dir/hooks/post-receive"
-    gitolite_hook="/home/git/share/gitolite/hooks/common/post-receive"
-
-    ln -s -f $gitolite_hook $project_hook
-  fi
-done
-``` 
 
 ### 4. Check app status
 
