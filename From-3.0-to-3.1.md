@@ -36,11 +36,11 @@ sudo -u gitlab -H bundle exec rake db:migrate RAILS_ENV=production
 
 ```
 
-### 3. Update post-receive hooks
+### 3. Update post-receive hooks 
 
 ```bash
 
-# Rewrite hook
+# Rewrite hook for gitolite 3
 sudo cp ./lib/hooks/post-receive /home/git/.gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
 
