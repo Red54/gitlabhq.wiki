@@ -1,16 +1,16 @@
-1. Move all your repositories in safe place
+### 1. Move all your repositories in safe place
 
 ```bash
 sudo mv /home/git/repositories /home/gitlab/bk/
 ```
 
-2. Remove git user with home dir
+### 2. Remove git user with home dir
 
 ```bash
 sudo userdel -r git
 ```
 
-3. Add git user
+### 3. Add git user
 
 ```bash
 
@@ -25,14 +25,14 @@ sudo userdel -r git
 
 ```
 
-4. Add git to gitlab user and gitlab to git
+### 4. Add git to gitlab user and gitlab to git
 
 ```bash
 sudo usermod -a -G git gitlab
 sudo usermod -a -G gitlab git
 ```
 
-5. Clone latest gitolite and setup it
+### 5. Clone latest gitolite and setup it
 
 ```bash
 sudo -H -u git git clone -b gl-v304 https://github.com/gitlabhq/gitolite.git /home/git/gitolite
@@ -45,7 +45,7 @@ sudo chmod 0444 /home/git/gitlab.pub
 sudo -u git -H sh -c "PATH=/home/git/bin:$PATH; gitolite setup -pk /home/git/gitlab.pub"
 ```
 
-6. Copy repos back
+### 6. Copy repos back
 
 ```bash
 sudo mv /home/gitlab/bk/repositories /home/git/
@@ -53,13 +53,13 @@ sudo chmod -R g+rwX /home/git/repositories/
 sudo chown -R git:git /home/git/repositories/
 ```
 
-7. Test gitolite clone
+### 7. Test gitolite clone
 
 ```bash
 sudo -u gitlab -H git clone git@localhost:gitolite-admin.git /tmp/gitolite-admin
 ```
 
-8. Copy hooks
+### 8. Copy hooks
 
 ```bash
 cd /home/gitlab/gitlab/
@@ -67,7 +67,7 @@ sudo cp ./lib/hooks/post-receive /home/git/.gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
 ```
 
-9. Move keys, repos to gitolite config
+### 9. Move keys, repos to gitolite config from gitlab app
 
 ```bash
 bundle exec rake gitlab:gitolite:update_keys RAILS_ENV=production
