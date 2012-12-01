@@ -28,6 +28,7 @@ Repository Branches:
 * [[Using Custom Omniauth Providers]]
 * [[Migrate from SQLite to MySQL]]
 * [[GitLab Under the Hood]]
+* [[Reinstall gitolite]]
 
 ### Unofficial installation guides
 These have been reported to work, but we can't guarantee it this stays this way.
