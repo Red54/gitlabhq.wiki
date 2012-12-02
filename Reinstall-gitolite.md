@@ -48,7 +48,7 @@ sudo -u git -H sh -c "PATH=/home/git/bin:$PATH; gitolite setup -pk /home/git/git
 ### 6. Copy repos back
 
 ```bash
-sudo mv /home/gitlab/bk/repositories /home/git/
+sudo mv /home/gitlab/bk /home/git/repositories
 sudo chmod -R g+rwX /home/git/repositories/
 sudo chown -R git:git /home/git/repositories/
 ```
@@ -70,7 +70,7 @@ sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
 ### 9. Move keys, repos to gitolite config from gitlab app
 
 ```bash
-bundle exec rake gitlab:gitolite:update_keys RAILS_ENV=production
-bundle exec rake gitlab:gitolite:update_repos RAILS_ENV=production
-bundle exec rake gitlab:app:enable_automerge RAILS_ENV=production
+sudo -u gitlab -H bundle exec rake gitlab:gitolite:update_keys RAILS_ENV=production
+sudo -u gitlab -H bundle exec rake gitlab:gitolite:update_repos RAILS_ENV=production
+sudo -u gitlab -H bundle exec rake gitlab:app:enable_automerge RAILS_ENV=production
 ```
