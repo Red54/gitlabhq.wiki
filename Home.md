@@ -64,7 +64,7 @@ It will guide you through a series of steps to rule out some common errors and h
 
 
 ## Links
-* [Demo](http://gitlabhq.com/demo.html)
+* [Demo](http://demo.gitlabhq.com/)
 * [Blog](http://blog.gitlabhq.com/)
 
 ## Contact
