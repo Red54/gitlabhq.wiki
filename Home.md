@@ -47,7 +47,7 @@ It will guide you through a series of steps to rule out some common errors and h
 
 * [[GitLab Under the Hood]]
 * [[Contribute]]
-* [Developer VirtualBox Image](https://github.com/gitlabhq/developer-vm)
+* [Vagrant VM for GITLAB Developer](https://github.com/gitlabhq/gitlab-vagrant-vm)
 * [[Pull Request requirements]]
 
 ## Guides
@@ -55,13 +55,6 @@ It will guide you through a series of steps to rule out some common errors and h
 * [Trouble-Shooting-Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [API](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
 * [[Export existing repositories to gitlab]]
-
-
-## VM image with deployed application
-
-* [Developer VirtualBox Image](https://github.com/gitlabhq/developer-vm) __recommended__
-* [[VirtualBox Image]]
-
 
 ## Links
 * [Demo](http://demo.gitlabhq.com/)
