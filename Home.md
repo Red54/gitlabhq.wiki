@@ -21,6 +21,9 @@ Repository Branches:
 * [[From-2.6-to-3.0]]
 * [[Update gitolite]]
 
+### Update to master
+* [[From-3.1-to-4.0]]
+
 ### Extras
 * [GitLab recipes](https://github.com/gitlabhq/gitlab-recipes)
 * [For Developers](https://github.com/gitlabhq/gitlabhq/blob/master/doc/development.md)
