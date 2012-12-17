@@ -29,7 +29,6 @@ sudo userdel -r git
 
 ```bash
 sudo usermod -a -G git gitlab
-sudo usermod -a -G gitlab git
 ```
 
 ### 5. Clone latest gitolite and setup it
@@ -49,7 +48,7 @@ sudo -u git -H sh -c "PATH=/home/git/bin:$PATH; gitolite setup -pk /home/git/git
 
 ```bash
 sudo mv /home/gitlab/bk /home/git/repositories
-sudo chmod -R g+rwX /home/git/repositories/
+sudo chmod -R ug+rwXs,o-rwx /home/git/repositories/
 sudo chown -R git:git /home/git/repositories/
 ```
 
