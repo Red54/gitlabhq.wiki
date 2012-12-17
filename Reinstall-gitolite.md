@@ -34,7 +34,7 @@ sudo usermod -a -G git gitlab
 ### 5. Clone latest gitolite and setup it
 
 ```bash
-sudo -H -u git git clone -b gl-v304 https://github.com/gitlabhq/gitolite.git /home/git/gitolite
+sudo -H -u git git clone -b gl-v320 https://github.com/gitlabhq/gitolite.git /home/git/gitolite
 cd /home/git
 sudo -u git -H mkdir bin
 sudo -u git sh -c 'echo -e "PATH=\$PATH:/home/git/bin\nexport PATH" >> /home/git/.profile'
