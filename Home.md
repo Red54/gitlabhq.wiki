@@ -53,8 +53,8 @@ It will guide you through a series of steps to rule out some common errors and h
 ## Guides
 
 * [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
-* [API](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
-* [[Export existing repositories to GitLab]]
+* [GitLab API docs](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
+* [[Ixport existing repositories to GitLab]]
 
 ## Links
 * [Demo](http://demo.gitlabhq.com/)
