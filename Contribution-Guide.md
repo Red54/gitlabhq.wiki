@@ -1,5 +1,10 @@
 If you want to contribute to GitLab, we advise you to setup a separate development environment for it.
 
+## Get to know GitLab
+
+If you want to know a few things about how GitLab works, have a look behind the scenes in our (growing) series called: [[GitLab Under the Hood]].
+
+
 ## Setup your development environment
 
 You can either follow the "ordinary" [Installation Guide](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md) to install it on your machine or use the [GitLab Vagrant VM](https://github.com/gitlabhq/gitlab-vagrant-vm) neatly containing GitLab into a VM. Installing it in a virtual machine makes it much easier to set up all the dependencies for integration testing.
@@ -41,7 +46,8 @@ We will only accept pull requests if:
 
 For examples of feedback on pull requests please look at our already [closed pull requests](https://github.com/gitlabhq/gitlabhq/pulls?direction=desc&page=1&sort=created&state=closed).
 
-# Running tests
+
+## Running tests
 
     # All in once
     bundle exec rake gitlab:test
