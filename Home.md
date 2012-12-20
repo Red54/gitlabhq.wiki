@@ -9,17 +9,17 @@ Repository Branches:
  * `stable`   - v3.1.0 | latest stable version (Recommended)
  * `master`   - latest changes, less stability
 
-## Installation and Configuration
+## Installation and upgrade guides
 
 ### Fresh Install
 * [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/install/installation.md)
 * [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md)
 
 ### Update from a Previous Release
-* [[From-3.0-to-3.1]]
-* [[From-2.9-to-3.0]]
-* [[From-2.6-to-3.0]]
-* [[Update gitolite]]
+* [[From 3.0 to 3.1]]
+* [[From 2.9 to 3.0]]
+* [[From 2.6 to 3.0]]
+* [[Update Gitolite]]
 
 ### Update to master
 * [[From-3.1-to-4.0]]
@@ -54,9 +54,9 @@ It will guide you through a series of steps to rule out some common errors and h
 
 ## Guides
 
-* [Trouble-Shooting-Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
+* [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [API](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
-* [[Export existing repositories to gitlab]]
+* [[Export existing repositories to GitLab]]
 
 ## Links
 * [Demo](http://demo.gitlabhq.com/)
