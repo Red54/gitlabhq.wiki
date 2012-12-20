@@ -29,32 +29,32 @@ Repository Branches:
 * [[Reinstall Gitolite]]
 * [[Setting up LDAP auth]]
 * [[Using Custom Omniauth Providers]]
-* [GitLab recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
+* [GitLab Recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
 
 ### Unofficial installation guides
-These have been reported to work, but we can't guarantee it it stays this way.
-**Use them with caution!**
+These have been reported to work, but we can't guarantee it stays this way.
+**Use with caution!**
 
 * [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
 * [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
 * [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
 
-## Reporting bugs & Getting help with Installation/Configuration issues
+## Reporting bugs & getting help with installation/configuration issues
 
 If you encountered an issue with GitLab, please follow the [[Issue Submission Guide]] to help us help you.
 It will guide you through a series of steps to rule out some common errors and help you gather and submit all the relevant information about your particular issue, in order for us to help you as quickly as possible.
 
-## Contribute
+## Developer guides
 
 * [[GitLab Under the Hood]]
 * [[Developer Guide]]
-* [Vagrant VM for GITLAB Developer](https://github.com/gitlabhq/gitlab-vagrant-vm)
+* [GitLab Vagrant VM for developer](https://github.com/gitlabhq/gitlab-vagrant-vm)
 
-## Guides
+## Other resources
 
 * [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [GitLab API docs](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
-* [[Ixport existing repositories to GitLab]]
+* [[Import existing repositories to GitLab]]
 
 ## Links
 * [Demo](http://demo.gitlabhq.com/)
@@ -62,11 +62,7 @@ It will guide you through a series of steps to rule out some common errors and h
 
 ## Contact
 
-If need help - ask us on twitter - `@gitlabhq` or use github issues
-
-## Wiki
-
-We are interested in good docs. If you have some fixes - send it to us with email
+If you need help, ask us on twitter @gitlabhq` or use our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq).
 
 
 ## OLD LINKS:
