@@ -47,10 +47,8 @@ It will guide you through a series of steps to rule out some common errors and h
 ## Contribute
 
 * [[GitLab Under the Hood]]
-* [[Contribute]]
-* [For Developers](https://github.com/gitlabhq/gitlabhq/blob/master/doc/development.md)
+* [[Developer Guide]]
 * [Vagrant VM for GITLAB Developer](https://github.com/gitlabhq/gitlab-vagrant-vm)
-* [[Pull Request requirements]]
 
 ## Guides
 
