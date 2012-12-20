@@ -36,12 +36,14 @@ You can either follow the "ordinary" [Installation Guide](https://github.com/git
 1. Push it to your fork
 1. Submit a pull request
 
-We will only accept pull requests if:
+We'll accept pull requests, if:
 
 * Your code has proper tests and all tests pass
-* Your code can be merged w/o problems
+* It can be merged without problems
 * It won't break existing functionality
 * It's quality code
+* You describe your PR properly (motive and method)
+* You provide screen shots when making changes to the UI
 * We like it :)
 
 For examples of feedback on pull requests please look at our already [closed pull requests](https://github.com/gitlabhq/gitlabhq/pulls?direction=desc&page=1&sort=created&state=closed).
