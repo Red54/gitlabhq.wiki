@@ -28,7 +28,7 @@ You can either follow the "ordinary" [Installation Guide](https://github.com/git
     bundle exec rake db:seed_fu RAILS_ENV=test
 
 
-## Fork, Code, Submit
+## Fork, code, submit
 
 1. Fork the project on GitHub
 1. Create a feature branch
@@ -47,7 +47,7 @@ We will only accept pull requests if:
 For examples of feedback on pull requests please look at our already [closed pull requests](https://github.com/gitlabhq/gitlabhq/pulls?direction=desc&page=1&sort=created&state=closed).
 
 
-## Running tests
+## Run tests
 
     # All in once
     bundle exec rake gitlab:test
