@@ -54,7 +54,7 @@ It will guide you through a series of steps to rule out some common errors and h
 
 * [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [GitLab API docs](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
-* [[Import existing repositories to GitLab]]
+* [[Import existing repositories into GitLab]]
 
 ## Links
 * [Demo](http://demo.gitlabhq.com/)
