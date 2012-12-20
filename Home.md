@@ -6,8 +6,8 @@ __v3.1.0 released__
 
 Repository Branches:
 
- * `master`   - latest changes, less stability
  * `stable`   - v3.1.0 | latest stable version (Recommended)
+ * `master`   - latest changes, less stability
 
 ## Installation and Configuration
 
@@ -25,23 +25,21 @@ Repository Branches:
 * [[From-3.1-to-4.0]]
 
 ### Extras
-* [GitLab recipes](https://github.com/gitlabhq/gitlab-recipes)
-* [For Developers](https://github.com/gitlabhq/gitlabhq/blob/master/doc/development.md)
+* [[Migrate from SQLite to MySQL]]
+* [[Reinstall Gitolite]]
 * [[Setting up LDAP auth]]
 * [[Using Custom Omniauth Providers]]
-* [[Migrate from SQLite to MySQL]]
-* [[GitLab Under the Hood]]
-* [[Reinstall gitolite]]
+* [GitLab recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
 
 ### Unofficial installation guides
-These have been reported to work, but we can't guarantee it this stays this way.
-**Use them with caution.**
+These have been reported to work, but we can't guarantee it it stays this way.
+**Use them with caution!**
 
 * [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
 * [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
 * [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
 
-## Issues
+## Reporting bugs & Getting help with Installation/Configuration issues
 
 If you encountered an issue with GitLab, please follow the [[Issue Submission Guide]] to help us help you.
 It will guide you through a series of steps to rule out some common errors and help you gather and submit all the relevant information about your particular issue, in order for us to help you as quickly as possible.
@@ -50,6 +48,7 @@ It will guide you through a series of steps to rule out some common errors and h
 
 * [[GitLab Under the Hood]]
 * [[Contribute]]
+* [For Developers](https://github.com/gitlabhq/gitlabhq/blob/master/doc/development.md)
 * [Vagrant VM for GITLAB Developer](https://github.com/gitlabhq/gitlab-vagrant-vm)
 * [[Pull Request requirements]]
 
