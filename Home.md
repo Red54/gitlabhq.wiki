@@ -30,7 +30,7 @@ Repository Branches:
 * [[Setting up LDAP auth]]
 * [[Using Custom Omniauth Providers]]
 * [GitLab Recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
-* [[Help with testing release candidate]]
+
 
 ### Unofficial installation guides
 These have been reported to work, but we can't guarantee it stays this way.
