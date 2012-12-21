@@ -4,48 +4,52 @@ GitLab is developed by a small core team of developers who like to spend their t
 
 Some errors are common and it may so happen, that you are not the only one who stumbled over a particular issue. We have [collected several of those and documented quick solutions](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide) for them.
 
-## Where to post your issue
+## First aid
 
-In order:
+Please visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) for any kind of question regarding the usage or adiministration/configuration of GitLab.
 
- * [Mailinglist](https://groups.google.com/forum/#!forum/gitlabhq) 
- * [Github Issues](https://github.com/gitlabhq/gitlabhq/issues)
+### Use the support forum if ...
 
-When you encounter an issue with GitlabHQ, first consider what _kind of issue_ you have. If it's an obvious bug or feature request, post it in [Github Issues](https://github.com/gitlabhq/gitlabhq/issues). All other issues should be discussed on the [Mailinglist](https://groups.google.com/forum/#!forum/gitlabhq) first.
+* You get permission denied errors
+* You can't see your repos
+* You have issues cloning, pulling or pushing
+* You have issues with web_hooks not firing
 
-### Use the mailinglist if ...
-
- * You get permission denied errors
- * You can't see your repos
- * You have issues cloning, pulling or pushing
- * You have issues with web_hooks not firing
-
-Use _The Search_ before posting, there's a good chance somebody else had the same issue you did.
-
-### Use Github Issues if ...
-
- * You found an obvious bug
- * Have a feature request
-
-If you're unsure where to post, post it to the mailinglist. There are a lot of helpful GitlabHQ users there who may be able to help you quickly.
-
-If your issue *is* a bug it will find its way from the mailinglist to Github Issues.
-
-By posting your question or issue to the proper location, you allow the development team to focus on development of GitlabHQ (including fixing bugs).
+**Search** for similar issues before posting your own, there's a good chance somebody else had the same issue you have now and had it resolved.
 
 
-## When post an issue
+## The extra mile
 
-Please use the following outline for new issue submissions
+### Use GitHub's issue tracker if ...
 
-> ### 1. Header explaining if its a bug or feature reques + title
-> 
-> ### 2. Content with bug description and logs if necessary. If UI -> provide a screenshot please
-> 
-> ***
-> 
-> ### 3. Current version (or commit id) of application, OS
+* You found an obvious bug or misbehavior in GitLab
+* You found pieces of documentation problematic or insufficient
+* Have a feature suggestion
 
-## Thanks!
+If you're unsure where to post, post it to the [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) first.
+There are a lot of helpful GitLab users there who may be able to help you quickly.
+If your particular issue turns out to be a bug, it will find its way from there to the [issue tracker on GitHub](https://github.com/gitlabhq/gitlabhq/issues).
 
-By taking the time to ask your question in the right place, you give the development team more time to develop GitLab into a better product for us all.
+
+## When submitting an issue or suggestion
+
+**Search** for similar entries before submitting your own, there's a good chance somebody else had the same issue or idea. Show your support with `:+1:` and/or join the discussion.
+
+Please consider the following points when submitting an **issue**:
+
+* Summarize your issue in one sentence (what happened wrong, when you did/expected something else)
+* Describe your issue in detail (including steps to reproduce)
+* Add logs or screen shots when possible
+* Describe your setup (use relevant parts from `sudo -u gitlab -H bundle exec rake gitlab:env:info`)
+
+Please consider the following points when submitting a feature **suggestion**:
+
+* Summarize your suggestion in one sentence
+* Describe your idea (intent, use cases, benefits, caveats, mock ups, etc.)
+* Where appropriate, provide comparisons to other solutions
+* Can it be broken down into smaller parts?
+* Would you be willing to implement it?
+
+## Thank you!
+
+By taking the time to ask your question in the right place, you help the development team to organize and prioritize issues and suggestions in order to make GitLab a better product for us all.
