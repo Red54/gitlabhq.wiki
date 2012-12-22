@@ -23,7 +23,7 @@ I wrote a bash script which will do it automatically for you. Just make sure all
 
 # Get latest code
 sudo -u gitlab -H git fetch
-sudo -u gitlab -H git checkout v4.0.0rc1
+sudo -u gitlab -H git checkout v4.0.0rc2
 
 # Install gems for MySQL
 sudo -u gitlab -H bundle install --without development test postgres
