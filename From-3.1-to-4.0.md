@@ -93,12 +93,36 @@ do
 done
 ```
 
+### 4. Replace config with new one
 
-### 4. Check GitLab's status
+
+    # backup old one
+    sudo -u gitlab -H cp config/gitlab.yml config/gitlab.yml.old
+
+    # copy new one
+    sudo -u gitlab -H cp config/gitlab.yml.example config/gitlab.yml
+
+    # edit it
+    sudo -u gitlab -H vim config/gitlab.yml
+
+
+### 5. Disable ssh known_host check for own domain
+
+
+    echo "Host localhost
+       StrictHostKeyChecking no
+       UserKnownHostsFile=/dev/null" | sudo tee -a /etc/ssh/ssh_config
+
+    echo "Host YOUR_DOMAIN_NAME
+       StrictHostKeyChecking no
+       UserKnownHostsFile=/dev/null" | sudo tee -a /etc/ssh/ssh_config
+
+
+### 6. Check GitLab's status
 
     sudo -u gitlab -H bundle exec rake gitlab:check RAILS_ENV=production
 
 
-### 5. Start GitLab & Resque 
+### 7. Start GitLab & Resque 
 
     sudo service gitlab start
