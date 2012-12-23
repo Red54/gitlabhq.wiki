@@ -1,3 +1,5 @@
+# THIS INSTRUCTION IS NOT COMPLETE. PLEASE WAIT UNTIL WE FINISH IT
+
 ## Important changes
 
 * Support for SQLite was dropped
