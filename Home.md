@@ -1,4 +1,4 @@
-__v3.1.0 released__
+__v4.0.0 released__
 
 ## GitLab — Keep & manage your code on your own server
 
@@ -6,23 +6,23 @@ __v3.1.0 released__
 
 Repository Branches:
 
- * `stable`   - v3.1.0 | latest stable version (Recommended)
+ * `4-0-stable`   - v4.0.0 | latest stable version (Recommended)
  * `master`   - latest changes, less stability
 
 ## Installation and upgrade guides
 
 ### Fresh Install
-* [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/install/installation.md)
+* [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/4-0-stable/doc/install/installation.md)
 * [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md)
 
 ### Update from a Previous Release
+* [[From-3.1-to-4.0]]
 * [[From 3.0 to 3.1]]
 * [[From 2.9 to 3.0]]
 * [[From 2.6 to 3.0]]
 * [[Update Gitolite]]
 
 ### Update to master
-* [[From-3.1-to-4.0]]
 
 ### Extras
 * [[Migrate from SQLite to MySQL]]
