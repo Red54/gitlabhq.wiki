@@ -1,6 +1,7 @@
 ## Important changes
 
 * Support for SQLite was dropped
+* Support for gitolite 2 was dropped
 * Projects are organized in namespaces
 * The GitLab post-receive hook needs to be updated
 * The configuration file needs to be updated
