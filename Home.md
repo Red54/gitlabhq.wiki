@@ -7,6 +7,7 @@ __v4.0.0 released__
 Repository Branches:
 
  * `4-0-stable`   - v4.0.0 | latest stable version (Recommended)
+ * `3-1-stable`   - v3.1.0 | old stable version
  * `master`   - latest changes, less stability
 
 ## Installation and upgrade guides
