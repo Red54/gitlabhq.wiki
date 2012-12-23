@@ -40,14 +40,12 @@ sudo -u gitlab -H bundle exec rake gitlab:enable_namespaces RAILS_ENV=production
 
 ```
 
-### 3. Update post-receive hooks 
+### 3. Update post-receive hooks  (Requires gitolite v3 )
 
-#### For Gitolite v3
 
 Step 1: Rewrite post-receive hook
 
 ```bash
-# Rewrite hook for Gitolite 3
 sudo cp ./lib/hooks/post-receive /home/git/.gitolite/hooks/common/post-receive
 sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
 ```
@@ -62,36 +60,6 @@ sudo -u gitlab -H vim lib/support/rewrite-hooks.sh
 sudo -u git -H lib/support/rewrite-hooks.sh
 ```
 
-#### For Gitolite v2
-
-Step 1: rewrite the post-receive hook
-
-```
-sudo cp ./lib/hooks/post-receive /home/git/share/gitolite/hooks/common/post-receive
-sudo chown git:git /home/git/share/gitolite/hooks/common/post-receive
-```
-
-Step 2: Replace symlinks in project to valid place
-
-```bash
-#!/bin/bash
-src="/home/git/repositories"
-for dir in `ls "$src/"`
-do
-  if [ -d "$src/$dir" ]; then
-
-  if [ "$dir" = "gitolite-admin.git" ]
-  then
-    continue 
-  fi
-    
-   project_hook="$src/$dir/hooks/post-receive"
-   gitolite_hook="/home/git/share/gitolite/hooks/common/post-receive"
-    
-   ln -s -f $gitolite_hook $project_hook
-  fi
-done
-```
 
 ### 4. Replace config with new one
 
