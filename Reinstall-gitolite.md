@@ -74,5 +74,5 @@ sudo chown git:git /home/git/.gitolite/hooks/common/post-receive
 ```bash
 sudo -u gitlab -H bundle exec rake gitlab:gitolite:update_keys RAILS_ENV=production
 sudo -u gitlab -H bundle exec rake gitlab:gitolite:update_repos RAILS_ENV=production
-sudo -u gitlab -H bundle exec rake gitlab:app:enable_automerge RAILS_ENV=production
+sudo -u gitlab -H bundle exec rake gitlab:enable_automerge RAILS_ENV=production
 ```
