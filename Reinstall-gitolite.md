@@ -1,3 +1,5 @@
+This guide allow to quickly setup gitolite v3 from scratch saving existing repositories
+
 ### 1. Move all your repositories in safe place
 
 ```bash
