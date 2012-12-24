@@ -49,7 +49,7 @@ sudo -u git -H sh -c "PATH=/home/git/bin:$PATH; gitolite setup -pk /home/git/git
 ### 6. Copy repos back
 
 ```bash
-cd home/gitlab/bk
+cd /home/gitlab/bk
 sudo cp -R ./  /home/git/repositories
 sudo chmod -R ug+rwXs,o-rwx /home/git/repositories/
 sudo chown -R git:git /home/git/repositories/
