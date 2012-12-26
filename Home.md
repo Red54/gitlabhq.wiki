@@ -31,7 +31,7 @@ Repository Branches:
 * [[Setting up LDAP auth]]
 * [[Using Custom Omniauth Providers]]
 * [GitLab Recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
-* [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides)
+* [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides) for other distros
 
 ## Reporting bugs & getting help with installation/configuration issues
 
