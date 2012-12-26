@@ -31,15 +31,7 @@ Repository Branches:
 * [[Setting up LDAP auth]]
 * [[Using Custom Omniauth Providers]]
 * [GitLab Recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
-
-
-### Unofficial installation guides
-These have been reported to work, but we can't guarantee it stays this way.
-**Use with caution!**
-
-* [Unofficial CentOS guide for v2.6](http://dlaxar.blogspot.co.at/2012/06/installing-gitlab-with-gitolite-on.html)
-* [Unofficial Debian Packages](https://github.com/gitlabhq/gitlab-public-wiki/wiki/GitLab-Debian-packages-%28unofficial%29)
-* [Generating Debian Package Files](https://github.com/gitlabhq/gitlabhq/pull/1094)
+* [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides)
 
 ## Reporting bugs & getting help with installation/configuration issues
 
