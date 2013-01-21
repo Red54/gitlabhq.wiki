@@ -17,6 +17,7 @@ Repository Branches:
 * [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md)
 
 ### Update from a Previous Release
+* [[From-4.0-to-4.1]]
 * [[From-3.1-to-4.0]]
 * [[From 3.0 to 3.1]]
 * [[From 2.9 to 3.0]]
