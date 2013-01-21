@@ -29,8 +29,10 @@ sudo -u gitlab -H bundle exec rake db:migrate RAILS_ENV=production
 ### 3. Replace init.d script with a new one
 
 ```
-
+# backup old one
 sudo mv /etc/init.d/gitlab /etc/init.d/gitlab.old
+
+# get new one usign sidekiq
 sudo curl --output /etc/init.d/gitlab https://raw.github.com/gitlabhq/gitlab-recipes/4-1-stable/init.d/gitlab
 sudo chmod +x /etc/init.d/gitlab
 
@@ -44,3 +46,7 @@ sudo chmod +x /etc/init.d/gitlab
 ### 5. Start GitLab & Sidekiq
 
     sudo service gitlab start
+
+### 6. Remove old init.d script
+
+    sudo rm /etc/init.d/gitlab.old
