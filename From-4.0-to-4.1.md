@@ -3,7 +3,7 @@
 * Resque replaced with Sidekiq
 * New options for configuration file added
 * Init.d script should be updated
-* requires ruby1.9.3-p327
+* __requires ruby1.9.3-p327__
 
 - - -
 
