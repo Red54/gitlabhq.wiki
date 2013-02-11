@@ -1,0 +1,72 @@
+__Before: `sudo service stop gitlab`__
+
+__1. add bash to git user__
+
+```
+sudo chsh -s /bin/bash git
+```
+
+__2. git clone gitlab-shell__
+
+```
+sudo -u git -H git clone https://github.com/gitlabhq/gitlab-shell.git /home/git/gitlab-shell
+```
+
+__3. setup gitlab-shell__
+
+```
+# chmod all repos and files under git
+sudo chown git:git -R /home/git/repositories/
+
+# login as git
+sudo su git
+cd /home/git/gitlab-shell
+
+# copy config
+cp config.yml.example config.yml
+
+# change url to gitlab instance
+vim config.yml
+
+# rewrite hooks
+./support/rewrite-hooks.sh
+
+
+# exit from git user
+exit
+```
+
+__4. Copy gitlab instance to git user__
+
+```
+sudo cp -R /home/gitlab/gitlab /home/git/gitlab
+sudo chown git:git -R /home/git/gitlab
+sudo rm /tmp/gitlab.socket
+sudo rm -rf /home/gitlab/gitlab-satellites
+```
+
+__5. Update gitlab to recent version__
+
+```
+cd /home/git/gitlab
+
+# change satellites path, repos_path  etc...
+vim config/gitlab.yml
+
+sudo -u git -H git pull origin master 
+sudo -u git -H bundle
+sudo -u git -H bundle exec rake db:migrate RAILS_ENV=production
+sudo -u git -H bundle exec rake gitlab:shell:setup RAILS_ENV=production
+sudo -u git -H bundle exec rake gitlab:satellites:create RAILS_ENV=production
+```
+
+__6. Update init.d script and nginx config__
+
+__7. Start gitlab instace__
+
+```
+sudo service gitlab start
+
+# In 5-10 seconds lets check gitlab-shell
+sudo -u git -H /home/git/gitlab-shell/bin/check
+```
