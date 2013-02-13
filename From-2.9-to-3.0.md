@@ -7,7 +7,8 @@
 ```bash
 
 # Get latest code
-git pull origin stable
+git fetch origin
+git checkout v3.0.3
 
 # Install gems
 bundle install --without development test postgres
