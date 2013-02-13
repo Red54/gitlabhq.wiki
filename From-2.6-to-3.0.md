@@ -7,7 +7,9 @@
 
 ```bash
 # Get latest code
-sudo -u gitlab git pull origin stable
+git fetch origin
+git checkout v3.0.3
+
 
 # Install libs
 sudo -u gitlab bundle install --without development test postgres
