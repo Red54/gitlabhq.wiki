@@ -1,4 +1,4 @@
-__v4.1.0 released__
+__v4.2.0 released__
 
 ## GitLab — Keep & manage your code on your own server
 
@@ -6,9 +6,9 @@ __v4.1.0 released__
 
 Repository Branches:
 
- * `4-1-stable`   - v4.1.0 | latest stable version (Recommended)
- * `4-0-stable`   - v4.0.1 | prev stable version
- * `3-1-stable`   - v3.1.0 | old stable version
+ * `4-2-stable`   - v4.2.0 | latest stable version (Recommended)
+ * `4-1-stable`   - v4.1.0 | prev stable version
+ * `4-0-stable`   - v4.0.1 | old stable version
  * `master`   - latest changes, less stability
 
 ## Installation and upgrade guides
@@ -22,9 +22,6 @@ Repository Branches:
 * [[From-4.1-to-4.2]]
 * [[From-4.0-to-4.1]]
 * [[From-3.1-to-4.0]]
-* [[From 3.0 to 3.1]]
-* [[From 2.9 to 3.0]]
-* [[From 2.6 to 3.0]]
 * [[Update Gitolite]]
 
 ### Update to master
@@ -65,7 +62,6 @@ If you need help, ask us on twitter @gitlabhq` or use our [Support Forum](https:
 
 ## OLD LINKS:
 
-* [[From 2.8 to 2.9]]
-* [[From 2.7 to 2.9]]
-* [[From 2.6.x to 2.9.0]]
-* [[From 2.2 and higher to 2.9]]
+* [[From 3.0 to 3.1]]
+* [[From 2.9 to 3.0]]
+* [[From 2.6 to 3.0]]
