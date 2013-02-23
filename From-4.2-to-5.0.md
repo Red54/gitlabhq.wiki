@@ -1,4 +1,4 @@
-__Before: `sudo service stop gitlab`__
+__Before: `sudo service gitlab stop`__
 
 __1. add bash to git user__
 
