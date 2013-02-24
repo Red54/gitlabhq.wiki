@@ -14,7 +14,7 @@ Repository Branches:
 ## Installation and upgrade guides
 
 ### Fresh Install
-* [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/4-1-stable/doc/install/installation.md)
+* [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/4-2-stable/doc/install/installation.md)
 * [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md)
 
 ### Update from a Previous Release
