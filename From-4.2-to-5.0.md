@@ -58,6 +58,7 @@ sudo -u git -H git checkout ab19196391f6383cd11a9f2f748bc2a90287fcc4
 sudo -u git -H bundle
 sudo -u git -H bundle exec rake db:migrate RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:shell:setup RAILS_ENV=production
+sudo -u git -H bundle exec rake gitlab:shell:build_missing_projects RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:satellites:create RAILS_ENV=production
 ```
 
