@@ -17,6 +17,10 @@ Please visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabh
 
 **Search** for similar issues before posting your own, there's a good chance somebody else had the same issue you have now and had it resolved.
 
+## Feature suggestions
+
+Feature suggestions don't belong in issues but can go to http://gitlab.uservoice.com/forums/176466-general where they can be voted on.
+
 ## The extra mile
 
 ### Use GitHub's issue tracker if ...
