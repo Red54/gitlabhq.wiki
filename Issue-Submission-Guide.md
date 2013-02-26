@@ -25,13 +25,16 @@ Feature suggestions don't belong in issues but can go to [Feedback forum](http:/
 
 Community support in the [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) is done by volunteers. Paid support is available from [GitLab.com](http://blog.gitlab.com/services/)
 
+## Pull requests
+
+Code speaks louder than words. If you can please submit a pull request with the fix including tests.
+
 ## The extra mile
 
 ### Use GitHub's issue tracker if ...
 
 * For obvious bugs or misbehavior in GitLab in the master branch. Please include the revision id and a reproducible test case.
 * For problematic or insufficient documentation. Please include a suggestion to improve it.
-* Have a feature suggestion
 
 If you're unsure where to post, post it to the [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) first.
 There are a lot of helpful GitLab users there who may be able to help you quickly.
