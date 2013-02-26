@@ -21,6 +21,10 @@ Please visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabh
 
 Feature suggestions don't belong in issues but can go to [Feedback forum](http://gitlab.uservoice.com/forums/176466-general) where they can be voted on.
 
+## Paid support
+
+Community support in the [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) is done by volunteers. Paid support is available from [GitLab.com](http://blog.gitlab.com/services/)
+
 ## The extra mile
 
 ### Use GitHub's issue tracker if ...
