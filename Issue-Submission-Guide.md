@@ -52,14 +52,6 @@ Please consider the following points when submitting an **issue**:
 * Add logs or screen shots when possible
 * Describe your setup (use relevant parts from `sudo -u gitlab -H bundle exec rake gitlab:env:info`)
 
-Please consider the following points when submitting a feature **suggestion**:
-
-* Summarize your suggestion in one sentence
-* Describe your idea (intent, use cases, benefits, caveats, mock ups, etc.)
-* Where appropriate, provide comparisons to other solutions
-* Can it be broken down into smaller parts?
-* Would you be willing to implement it?
-
 ## Thank you!
 
 By taking the time to ask your question in the right place, you help the development team to organize and prioritize issues and suggestions in order to make GitLab a better product for us all.
