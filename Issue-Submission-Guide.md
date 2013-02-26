@@ -17,13 +17,12 @@ Please visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabh
 
 **Search** for similar issues before posting your own, there's a good chance somebody else had the same issue you have now and had it resolved.
 
-
 ## The extra mile
 
 ### Use GitHub's issue tracker if ...
 
-* You found an obvious bug or misbehavior in GitLab
-* You found pieces of documentation problematic or insufficient
+* For obvious bugs or misbehavior in GitLab in the master branch. Please include the revision id and a reproducible test case.
+* For problematic or insufficient documentation. Please include a suggestion to improve it.
 * Have a feature suggestion
 
 If you're unsure where to post, post it to the [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq) first.
