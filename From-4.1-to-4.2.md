@@ -4,7 +4,6 @@
 
 ### 2. Update code & db
 
-
 ```bash
 # Get latest code
 sudo -u gitlab git fetch
@@ -20,6 +19,14 @@ sudo -u gitlab bundle exec rake db:migrate RAILS_ENV=production
 ```
 
 
-### 3. Start all
+### 3. Check GitLab's status
+
+```bash
+sudo -u gitlab -H bundle exec rake gitlab:check RAILS_ENV=production
+```
+
+
+
+### 4. Start all
 
     sudo service gitlab start
