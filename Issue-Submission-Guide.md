@@ -19,7 +19,7 @@ Please visit our [Support Forum](https://groups.google.com/forum/#!forum/gitlabh
 
 ## Feature suggestions
 
-Feature suggestions don't belong in issues but can go to http://gitlab.uservoice.com/forums/176466-general where they can be voted on.
+Feature suggestions don't belong in issues but can go to [Feedback forum](http://gitlab.uservoice.com/forums/176466-general) where they can be voted on.
 
 ## The extra mile
 
