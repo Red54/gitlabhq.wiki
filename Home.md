@@ -42,7 +42,6 @@ It will guide you through a series of steps to rule out some common errors and h
 
 ## Developer guides
 
-* [[GitLab Under the Hood]]
 * [[Developer Guide]]
 * [GitLab Vagrant VM for developer](https://github.com/gitlabhq/gitlab-vagrant-vm)
 
