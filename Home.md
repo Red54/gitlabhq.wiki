@@ -4,6 +4,8 @@ __v4.2.0 released__
 
 ![Screen](https://github.com/downloads/gitlabhq/gitlabhq/gitlab.jpg)
 
+Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.md) for general information.
+
 Repository Branches:
 
  * `4-2-stable`   - v4.2.0 | latest stable version (Recommended)
