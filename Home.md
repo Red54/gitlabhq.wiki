@@ -37,11 +37,6 @@ Repository Branches:
 * [GitLab Recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
 * [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides) for other distros
 
-## Reporting bugs & getting help with installation/configuration issues
-
-If you encountered an issue with GitLab, please follow the [[Issue Submission Guide]] to help us help you.
-It will guide you through a series of steps to rule out some common errors and help you gather and submit all the relevant information about your particular issue, in order for us to help you as quickly as possible.
-
 ## Developer guides
 
 * [[Developer Guide]]
