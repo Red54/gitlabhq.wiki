@@ -1,0 +1,1 @@
+This page was moved. Use [this one](https://github.com/gitlabhq/gitlabhq/blob/master/CONTRIBUTING.md)
