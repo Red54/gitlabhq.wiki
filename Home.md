@@ -37,11 +37,6 @@ Repository Branches:
 * [GitLab Recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
 * [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides) for other distros
 
-## Developer guides
-
-* [[Developer Guide]]
-* [GitLab Vagrant VM for developer](https://github.com/gitlabhq/gitlab-vagrant-vm)
-
 ## Other resources
 
 * [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
