@@ -33,13 +33,12 @@ v4.2.0
 * [GitLab Recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
 * [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides) for other distros
 
-## Other resources
+### Other resources
 
 * [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [[Import existing repositories into GitLab]]
 
-
-## Old links
+### Old links
 
 * [[From 3.0 to 3.1]]
 * [[From 2.9 to 3.0]]
