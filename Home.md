@@ -30,13 +30,11 @@ v4.2.0
 * [[Reinstall Gitolite]]
 * [[Setting up LDAP auth]]
 * [[Using Custom Omniauth Providers]]
-* [GitLab Recipes](https://github.com/gitlabhq/gitlab-recipes) with installation scripts, configuration templates etc.
-* [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides) for other distros
 
-### Other resources
+### Resources on the public wiki
 
 * [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
-* [[Import existing repositories into GitLab]]
+* [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides) for other distros
 
 ### Old links
 
