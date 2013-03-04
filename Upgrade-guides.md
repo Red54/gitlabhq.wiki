@@ -2,8 +2,6 @@ __v4.2.0 released__
 
 ## GitLab — Keep & manage your code on your own server
 
-![Screen](https://github.com/downloads/gitlabhq/gitlabhq/gitlab.jpg)
-
 Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.md) for general information.
 
 Repository Branches:
@@ -12,12 +10,6 @@ Repository Branches:
  * `4-1-stable`   - v4.1.0 | prev stable version
  * `4-0-stable`   - v4.0.1 | old stable version
  * `master`   - latest changes, less stability
-
-## Installation and upgrade guides
-
-### Fresh Install
-* [Install current stable release (recommended)](https://github.com/gitlabhq/gitlabhq/blob/4-2-stable/doc/install/installation.md)
-* [Install bleeding edge (still-in-development) code](https://github.com/gitlabhq/gitlabhq/blob/master/doc/install/installation.md)
 
 ### Update from a Previous Release
 * [[From-4.1-to-4.2]]
