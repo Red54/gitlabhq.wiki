@@ -4,7 +4,7 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 Latest release: v4.2.0 released
 
-Repository Branches:
+### Repository Branches
 
  * `4-2-stable`   - v4.2.0 | latest stable version (Recommended)
  * `4-1-stable`   - v4.1.0 | prev stable version
