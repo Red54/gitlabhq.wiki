@@ -2,7 +2,9 @@
 
 Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.md) for general information.
 
-Latest release: v4.2.0 released
+### Latest release
+
+v4.2.0 released
 
 ### Repository Branches
 
@@ -12,6 +14,7 @@ Latest release: v4.2.0 released
  * `master`   - latest changes, less stability
 
 ### Update from a Previous Release
+
 * [[From-4.1-to-4.2]]
 * [[From-4.0-to-4.1]]
 * [[From-3.1-to-4.0]]
@@ -22,6 +25,7 @@ Latest release: v4.2.0 released
 * [[From-4.2-to-5.0]]
 
 ### Extras
+
 * [[Migrate from SQLite to MySQL]]
 * [[Reinstall Gitolite]]
 * [[Setting up LDAP auth]]
@@ -32,19 +36,13 @@ Latest release: v4.2.0 released
 ## Other resources
 
 * [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
-* [GitLab API docs](https://github.com/gitlabhq/gitlabhq/blob/stable/doc/api/README.md)
 * [[Import existing repositories into GitLab]]
-
-## Links
-* [Demo](http://demo.gitlabhq.com/)
-* [Blog](http://blog.gitlabhq.com/)
 
 ## Contact
 
 If you need help, ask us on twitter @gitlabhq` or use our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq).
 
-
-## OLD LINKS:
+## Old links
 
 * [[From 3.0 to 3.1]]
 * [[From 2.9 to 3.0]]
