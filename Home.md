@@ -4,7 +4,7 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 ### Latest release
 
-v4.2.0 released
+v4.2.0
 
 ### Repository Branches
 
@@ -38,9 +38,6 @@ v4.2.0 released
 * [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
 * [[Import existing repositories into GitLab]]
 
-## Contact
-
-If you need help, ask us on twitter @gitlabhq` or use our [Support Forum](https://groups.google.com/forum/#!forum/gitlabhq).
 
 ## Old links
 
