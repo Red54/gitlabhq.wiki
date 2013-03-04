@@ -1,8 +1,8 @@
-__v4.2.0 released__
-
-## GitLab — Keep & manage your code on your own server
+## GitLab upgrade guides
 
 Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.md) for general information.
+
+Latest release: v4.2.0 released
 
 Repository Branches:
 
