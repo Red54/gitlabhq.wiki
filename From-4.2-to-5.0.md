@@ -60,6 +60,13 @@ sudo -u git -H bundle exec rake db:migrate RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:shell:setup RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:shell:build_missing_projects RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:satellites:create RAILS_ENV=production
+
+
+# check permissions for /home/git/.ssh/
+
+sudo -u git -H chmod 700 /home/git/.ssh
+sudo -u git -H chmod 600 /home/git/.ssh/authorized_keys
+
 ```
 
 __6. Update init.d script and nginx config__
