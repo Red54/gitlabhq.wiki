@@ -61,6 +61,9 @@ sudo -u git -H bundle exec rake gitlab:shell:setup RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:shell:build_missing_projects RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:satellites:create RAILS_ENV=production
 
+# migrate wiki to git
+sudo -u git -H bundle exec rake gitlab:wiki:migrate RAILS_ENV=production
+
 
 # check permissions for /home/git/.ssh/
 
