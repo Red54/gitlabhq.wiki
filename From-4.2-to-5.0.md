@@ -26,6 +26,7 @@ cd /home/git/gitlab-shell
 cp config.yml.example config.yml
 
 # change url to gitlab instance
+# ! make sure url end with '/' like 'https://gitlab.example/'
 vim config.yml
 
 # rewrite hooks
