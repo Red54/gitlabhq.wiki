@@ -69,7 +69,7 @@ sudo -u git -H cp config/gitlab.yml.example config/gitlab.yml
 sudo -u git -H vim config/gitlab.yml
 
 
-sudo -u git -H bundle
+sudo -u git -H bundle install --without development test postgres --deployment
 sudo -u git -H bundle exec rake db:migrate RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:shell:setup RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:shell:build_missing_projects RAILS_ENV=production
