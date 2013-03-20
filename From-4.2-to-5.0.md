@@ -90,6 +90,16 @@ sudo -u git -H chmod 600 /home/git/.ssh/authorized_keys
 
 __6. Update init.d script and nginx config__
 
+
+```
+
+sudo vim /etc/init.d/gitlab
+sudo vim /etc/nginx/sites-enabled/gitlab
+sudo -u git -H vim /home/git/gitlab/config/unicorn.rb
+
+
+```
+
 __7. Start gitlab instace__
 
 ```
