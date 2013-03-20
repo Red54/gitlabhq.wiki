@@ -4,7 +4,9 @@
 * __requires ruby1.9.3__
 
 
-__Before: `sudo service gitlab stop`__
+__0. Stop gitlab__
+
+    sudo service gitlab stop
 
 __1. add bash to git user__
 
