@@ -105,6 +105,14 @@ __7. Start gitlab instace__
 ```
 sudo service gitlab start
 
+# check if unicorn and sidekiq started
+# If not try to logout, also check replaced path from '/home/gitlab/' to '/home/git/'
+# in nginx, unicorn, init.d etc
+ps aux | grep unicorn
+ps aux | grep sidekiq
+
+
+
 # In 5-10 seconds lets check gitlab-shell
 sudo -u git -H /home/git/gitlab-shell/bin/check
 ```
