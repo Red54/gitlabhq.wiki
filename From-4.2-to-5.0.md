@@ -56,11 +56,19 @@ __5. Update gitlab to recent version__
 ```
 cd /home/git/gitlab
 
-# change satellites path, repos_path  etc...
-vim config/gitlab.yml
+# backup current config
+sudo -u git -H cp config/gitlab.yml config/gitlab.yml.old
 
 sudo -u git -H git fetch
 sudo -u git -H git checkout 5-0-stable
+
+# replace config with recent one
+sudo -u git -H cp config/gitlab.yml.example config/gitlab.yml
+
+# edit it
+sudo -u git -H vim config/gitlab.yml
+
+
 sudo -u git -H bundle
 sudo -u git -H bundle exec rake db:migrate RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:shell:setup RAILS_ENV=production
