@@ -45,8 +45,10 @@ __4. Copy gitlab instance to git user__
 ```
 sudo cp -R /home/gitlab/gitlab /home/git/gitlab
 sudo chown git:git -R /home/git/gitlab
-sudo rm /tmp/gitlab.socket
 sudo rm -rf /home/gitlab/gitlab-satellites
+
+# if exists
+sudo rm /tmp/gitlab.socket
 ```
 
 __5. Update gitlab to recent version__
