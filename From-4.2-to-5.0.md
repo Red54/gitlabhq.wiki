@@ -14,7 +14,7 @@ sudo -u git -H git clone https://github.com/gitlabhq/gitlab-shell.git /home/git/
 
 __3. setup gitlab-shell__
 
-```
+```bash
 # chmod all repos and files under git
 sudo chown git:git -R /home/git/repositories/
 
@@ -42,7 +42,7 @@ exit
 
 __4. Copy gitlab instance to git user__
 
-```
+```bash
 sudo cp -R /home/gitlab/gitlab /home/git/gitlab
 sudo chown git:git -R /home/git/gitlab
 sudo rm -rf /home/gitlab/gitlab-satellites
@@ -53,7 +53,7 @@ sudo rm /tmp/gitlab.socket
 
 __5. Update gitlab to recent version__
 
-```
+```bash
 cd /home/git/gitlab
 
 # backup current config
@@ -97,7 +97,7 @@ sudo chmod -R u+rwX  /home/git/gitlab/tmp/pids
 
 __6. Update init.d script and nginx config__
 
-```
+```bash
 # init.d
 sudo rm /etc/init.d/gitlab
 sudo curl --output /etc/init.d/gitlab https://raw.github.com/gitlabhq/gitlab-recipes/master/init.d/gitlab
