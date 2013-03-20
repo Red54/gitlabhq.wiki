@@ -1,3 +1,9 @@
+## Important changes
+
+* We dont use `gitlab` user any more. Everything will be moved to `git` user
+* __requires ruby1.9.3__
+
+
 __Before: `sudo service gitlab stop`__
 
 __1. add bash to git user__
@@ -148,3 +154,6 @@ sudo -u git -H /home/git/gitlab-shell/bin/check
 sudo -u git -H bundle exec rake gitlab:check RAILS_ENV=production
 
 ```
+
+
+__P.S. If everything works as expected you can remove gitlab user from system__
