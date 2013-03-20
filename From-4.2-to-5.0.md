@@ -130,8 +130,10 @@ ps aux | grep sidekiq
 
 ```
 
-__ 8. Check installation__
+__8. Check installation__
 
+
+```bash
 # In 5-10 seconds lets check gitlab-shell
 sudo -u git -H /home/git/gitlab-shell/bin/check
 
@@ -144,3 +146,5 @@ sudo -u git -H /home/git/gitlab-shell/bin/check
 
 # Now check gitlab instance
 sudo -u git -H bundle exec rake gitlab:check RAILS_ENV=production
+
+```
