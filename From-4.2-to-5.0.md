@@ -90,12 +90,18 @@ sudo -u git -H chmod 600 /home/git/.ssh/authorized_keys
 
 __6. Update init.d script and nginx config__
 
+Replace path from '/home/gitlab/' to '/home/git/' in nginx, unicorn, init.d etc
 
 ```
-
+# init.d
 sudo vim /etc/init.d/gitlab
-sudo vim /etc/nginx/sites-enabled/gitlab
+
+# unicorn
 sudo -u git -H vim /home/git/gitlab/config/unicorn.rb
+
+#nginx
+sudo vim /etc/nginx/sites-enabled/gitlab
+sudo service nginx restart
 
 
 ```
@@ -103,6 +109,8 @@ sudo -u git -H vim /home/git/gitlab/config/unicorn.rb
 __7. Start gitlab instace__
 
 ```
+
+
 sudo service gitlab start
 
 # check if unicorn and sidekiq started
