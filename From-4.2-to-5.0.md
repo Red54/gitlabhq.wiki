@@ -60,7 +60,7 @@ cd /home/git/gitlab
 vim config/gitlab.yml
 
 sudo -u git -H git fetch
-sudo -u git -H git checkout ab19196391f6383cd11a9f2f748bc2a90287fcc4
+sudo -u git -H git checkout 5-0-stable
 sudo -u git -H bundle
 sudo -u git -H bundle exec rake db:migrate RAILS_ENV=production
 sudo -u git -H bundle exec rake gitlab:shell:setup RAILS_ENV=production
