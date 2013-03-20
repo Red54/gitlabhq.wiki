@@ -32,6 +32,9 @@ vim config.yml
 # rewrite hooks
 ./support/rewrite-hooks.sh
 
+# check ruby version for git user ( 1.9 required!! )
+# gitlab shell requires system ruby 1.9
+ruby -v
 
 # exit from git user
 exit
