@@ -85,9 +85,14 @@ sudo -u git -H bundle exec rake gitlab:wiki:migrate RAILS_ENV=production
 sudo -u git -H chmod 700 /home/git/.ssh
 sudo -u git -H chmod 600 /home/git/.ssh/authorized_keys
 
-# check permissions for /home/git/gitlab/tmp/pids
+# check permissions for /home/git/gitlab/
+sudo chown -R git /home/git/gitlab/log/
+sudo chown -R git /home/git/gitlab/tmp/
+sudo chmod -R u+rwX  /home/git/gitlab/log/
+sudo chmod -R u+rwX  /home/git/gitlab/tmp/
 sudo -u git -H mkdir /home/git/gitlab/tmp/pids/
-sudo chmod -R u+rwX  /home/git/gitlab/tmp/pids/
+sudo chmod -R u+rwX  /home/git/gitlab/tmp/pids
+
 ```
 
 __6. Update init.d script and nginx config__
