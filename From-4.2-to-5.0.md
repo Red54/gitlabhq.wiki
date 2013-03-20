@@ -92,16 +92,18 @@ sudo chmod -R u+rwX  /home/git/gitlab/tmp/pids/
 
 __6. Update init.d script and nginx config__
 
-Replace path from '/home/gitlab/' to '/home/git/' in nginx, unicorn, init.d etc
-
 ```
 # init.d
-sudo vim /etc/init.d/gitlab
+sudo rm /etc/init.d/gitlab
+sudo curl --output /etc/init.d/gitlab https://raw.github.com/gitlabhq/gitlab-recipes/master/init.d/gitlab
+sudo chmod +x /etc/init.d/gitlab
 
 # unicorn
-sudo -u git -H vim /home/git/gitlab/config/unicorn.rb
+sudo -u git -H cp /home/git/gitlab/config/unicorn.rb /home/git/gitlab/config/unicorn.rb.old
+sudo -u git -H cp /home/git/gitlab/config/unicorn.rb.example /home/git/gitlab/config/unicorn.rb
 
 #nginx
+# Replace path from '/home/gitlab/' to '/home/git/'
 sudo vim /etc/nginx/sites-enabled/gitlab
 sudo service nginx restart
 
