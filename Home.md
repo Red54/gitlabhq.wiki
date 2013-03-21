@@ -4,17 +4,18 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 ### Latest release
 
-v4.2.0
+v5.0.0
 
 ### Repository Branches
 
- * `4-2-stable`   - v4.2.0 | latest stable version (Recommended)
- * `4-1-stable`   - v4.1.0 | prev stable version
- * `4-0-stable`   - v4.0.1 | old stable version
+ * `5-0-stable`   - v5.0.0 | latest stable version (Recommended)
+ * `4-1-stable`   - v4.2.0 | prev stable version
+ * `4-0-stable`   - v4.1.0 | old stable version
  * `master`   - latest changes, less stability
 
 ### Update from a Previous Release
 
+* [[From-4.2-to-5.0]]
 * [[From-4.1-to-4.2]]
 * [[From-4.0-to-4.1]]
 * [[From-3.1-to-4.0]]
@@ -22,7 +23,7 @@ v4.2.0
 
 ### Update to master
 
-* [[From-4.2-to-5.0]]
+* [[From-5.0-to-5.1]]
 
 ### Extras
 
