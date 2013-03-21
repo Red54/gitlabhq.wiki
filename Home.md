@@ -9,8 +9,8 @@ v5.0.0
 ### Repository Branches
 
  * `5-0-stable`   - v5.0.0 | latest stable version (Recommended)
- * `4-1-stable`   - v4.2.0 | prev stable version
- * `4-0-stable`   - v4.1.0 | old stable version
+ * `4-2-stable`   - v4.2.0 | prev stable version
+ * `4-1-stable`   - v4.1.0 | old stable version
  * `master`   - latest changes, less stability
 
 ### Update from a Previous Release
