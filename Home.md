@@ -2,9 +2,8 @@
 
 Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.md) for general information.
 
-### Latest release
+### Latest release: 5.0.0
 
-_v5.0.0_
 
 ### Repository Branches
 
