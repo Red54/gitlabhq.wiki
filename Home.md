@@ -31,11 +31,6 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 * [[Setting up LDAP auth]]
 * [[Using Custom Omniauth Providers]]
 
-### Resources on the public wiki
-
-* [Trouble Shooting Guide](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Trouble-Shooting-Guide)
-* [Unofficial Installation Guides](https://github.com/gitlabhq/gitlab-public-wiki/wiki/Unofficial-Installation-Guides) for other distros
-
 ### Old links
 
 * [[From 3.0 to 3.1]]
