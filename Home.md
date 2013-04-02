@@ -25,7 +25,7 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 * [[From-5.0-to-5.1]] (do not use yet)
 
-### Other update guides
+### Updating components
 
 * [[Update Gitolite]] (only relevant for 4.2 and older)
 * [[Reinstall Gitolite]] (only relevant for 4.2 and older)
