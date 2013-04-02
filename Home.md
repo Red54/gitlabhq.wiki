@@ -27,8 +27,8 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 ### Other update guides
 
-* [[Update Gitolite]]
-* [[Reinstall Gitolite]]
-* [[Migrate from SQLite to MySQL]]
+* [[Update Gitolite]] (only relevant for 4.2 and older)
+* [[Reinstall Gitolite]] (only relevant for 4.2 and older)
+* [[Migrate from SQLite to MySQL]] (only relevant for 3.1 and older)
 * [[Setting up LDAP auth]] (will be moved to installation guide)
 * [[Using Custom Omniauth Providers]] (will be moved to installation guide)
