@@ -7,7 +7,7 @@
 ```
 
 sudo -u git -H git fetch
-sudo -u git -H git checkout 5-0-stable
+sudo -u git -H git checkout 5-1-stable
 
 ```
 
