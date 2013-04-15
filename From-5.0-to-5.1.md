@@ -1,0 +1,34 @@
+### 1. stop server
+
+    sudo service gitlab stop
+
+### 2. get latest code
+
+```
+
+sudo -u git -H git fetch
+sudo -u git -H git checkout 5-0-stable
+
+```
+
+### 3. Install libs, migrations etc
+
+```
+sudo -u git -H bundle install --without development test postgres --deployment
+sudo -u git -H bundle exec rake db:migrate RAILS_ENV=production
+sudo -u git -H bundle exec rake migrate_merge_requests RAILS_ENV=production
+
+```
+
+### 4. Update init.d script with a new one
+
+```bash
+# init.d
+sudo rm /etc/init.d/gitlab
+sudo curl --output /etc/init.d/gitlab https://raw.github.com/gitlabhq/gitlab-recipes/5-0-stable/init.d/gitlab
+sudo chmod +x /etc/init.d/gitlab
+```
+
+### 5. Start application
+
+    sudo service gitlab start
