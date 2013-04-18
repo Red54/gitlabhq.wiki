@@ -7,8 +7,8 @@
 ```bash
 
 # Get latest code
-git fetch origin
-git checkout v3.0.3
+sudo -u gitlab -H git fetch origin
+sudo -u gitlab -H git checkout v3.0.3
 
 # Install gems
 sudo -u gitlab -H bundle install --without development test postgres
