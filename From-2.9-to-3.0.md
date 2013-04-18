@@ -26,8 +26,7 @@ sudo -u git -H sed -i "s/\(GIT_CONFIG_KEYS\s*=>*\s*\).\{2\}/\\1'\.\*'/g" /home/g
 sudo -u git -H sed -i 's/\(GL_GITCONFIG_KEYS\s*=>*\s*\).\{2\}/\\1"\.\*"/g' /home/git/.gitolite.rc
 
 # Check APP Status
-bundle exec rake gitlab:app:status RAILS_ENV=production
-
+sudo -u gitlab bundle exec rake gitlab:app:status RAILS_ENV=production
 ```
 
 
