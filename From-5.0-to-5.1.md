@@ -1,3 +1,8 @@
+## Release notes:
+
+* `unicorn` replaced with `puma`
+* merge request cached diff will be truncated
+
 ### 1. stop server
 
     sudo service gitlab stop
