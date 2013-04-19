@@ -2,7 +2,7 @@
 
 Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.md) for general information.
 
-### Latest release: 5.0.0
+### Latest release: 5.0.1
 
 ### Repository Branches
 
