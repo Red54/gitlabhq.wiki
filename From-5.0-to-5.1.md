@@ -19,6 +19,9 @@ sudo -u git -H git checkout 5-1-stable
 ### 3. Install libs, migrations etc
 
 ```
+sudo -u git -H cp config/puma.rb.example config/puma.rb
+
+
 sudo -u git -H bundle install --without development test postgres --deployment
 sudo -u git -H bundle exec rake db:migrate RAILS_ENV=production
 sudo -u git -H bundle exec rake migrate_merge_requests RAILS_ENV=production
