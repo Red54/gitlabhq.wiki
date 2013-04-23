@@ -13,6 +13,7 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 ### Update guides
 
+* [From-5.0-to-5.1](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/5.0-to-5.1.md) (do not use yet)
 * [[From-4.2-to-5.0]]
 * [[From-4.1-to-4.2]]
 * [[From-4.0-to-4.1]]
@@ -23,8 +24,7 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 ### Unreleased update guide
 
-* [From-5.0-to-5.1](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/5.0-to-5.1.md) (do not use yet)
-
+*
 ### Updating components
 
 * [[Update Gitolite]] (only relevant for 4.2 and older)
