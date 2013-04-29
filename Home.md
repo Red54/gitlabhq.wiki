@@ -25,7 +25,8 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 ### Unreleased update guide
 
-*
+* [From-5.1-to-5.2](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/5.1-to-5.2.md)
+
 ### Updating components
 
 * [[Update Gitolite]] (only relevant for 4.2 and older)
