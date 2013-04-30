@@ -14,14 +14,14 @@ Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.
 
 ### Update guides
 
-* [From-5.0-to-5.1](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/5.0-to-5.1.md)
-* [From-4.2-to-5.0](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/4.2-to-5.0.md)
-* [From-4.1-to-4.2](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/4.1-to-4.2.md)
-* [From-4.0-to-4.1](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/4.0-to-4.1.md)
-* [From-3.1-to-4.0](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/3.1-to-4.0.md)
-* [From 3.0 to 3.1](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/3.0-to-3.1.md)
-* [From 2.9 to 3.0](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/2.9-to-3.0.md)
-* [From 2.6 to 3.0](https://github.com/gitlabhq/gitlabhq/blob/5-1-stable/doc/update/2.6-to-3.0.md)
+* [From-5.0-to-5.1](https://github.com/gitlabhq/gitlabhq/blob/master/doc/update/5.0-to-5.1.md)
+* [From-4.2-to-5.0](https://github.com/gitlabhq/gitlabhq/blob/master/doc/update/4.2-to-5.0.md)
+* [From-4.1-to-4.2](https://github.com/gitlabhq/gitlabhq/blob/master/doc/update/4.1-to-4.2.md)
+* [From-4.0-to-4.1](https://github.com/gitlabhq/gitlabhq/blob/master/doc/update/4.0-to-4.1.md)
+* [From-3.1-to-4.0](https://github.com/gitlabhq/gitlabhq/blob/master/doc/update/3.1-to-4.0.md)
+* [From 3.0 to 3.1](https://github.com/gitlabhq/gitlabhq/blob/master/doc/update/3.0-to-3.1.md)
+* [From 2.9 to 3.0](https://github.com/gitlabhq/gitlabhq/blob/master/doc/update/2.9-to-3.0.md)
+* [From 2.6 to 3.0](https://github.com/gitlabhq/gitlabhq/blob/master/doc/update/2.6-to-3.0.md)
 
 ### Unreleased update guide
 
