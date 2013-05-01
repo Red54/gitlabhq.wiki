@@ -1,4 +1,4 @@
-Please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.md) for general information.
+This wiki is not used, please see the [README](https://github.com/gitlabhq/gitlabhq/blob/master/README.md) for general information.
 
 Please consult the [new versions and upgrading](https://github.com/gitlabhq/gitlabhq#new-versions-and-upgrading) section in the README for upgrading information.
 
