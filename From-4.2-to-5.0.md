@@ -1,6 +1,6 @@
 ## Important changes
 
-* We dont use `gitlab` user any more. Everything will be moved to `git` user
+* We don't use `gitlab` user any more. Everything will be moved to `git` user
 * __requires ruby1.9.3__
 
 
